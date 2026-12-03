@@ -1,0 +1,240 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const SITE_URL = 'https://artificialigknorance.com';
+const APP_STORE_URL = 'https://apps.apple.com/us/app/knock-code-keeper/id6841531644';
+const APP_ICON = '/images/knock-icon.webp';
+
+const faqs = [
+    {
+        q: 'What is Knock?',
+        a: "A free app for the codes you can never remember: door codes, gate codes, elevator and lockbox numbers, a PIN or two. Each code is a card on your iPhone. Give a card a place, and when you arrive your Apple Watch and the Codes Here widget show it without you touching anything."
+    },
+    {
+        q: 'Is it free? Are there ads?',
+        a: "Free, with no ads, no subscription and nothing to buy."
+    },
+    {
+        q: 'Do I need an account?',
+        a: "No. There's no sign-up, no email and no password. You open it and add your first card."
+    },
+    {
+        q: 'Where are my codes kept?',
+        a: "On your iPhone and your Apple Watch, and nowhere else. The iPhone stores them in the Keychain, marked for that one device, so they don't go to iCloud. The flip side is that a new iPhone starts empty. The app sits behind Face ID or your passcode and hides your codes in the app switcher."
+    },
+    {
+        q: 'What does it do with my location?',
+        a: "It works out which of your saved places is closest, on your own iPhone and Apple Watch. The location isn't stored, shared or sent anywhere. If you never save a place, it never needs to."
+    },
+    {
+        q: 'Does it connect to the internet?',
+        a: "Only to ask the App Store whether a newer version is out. That check sends nothing about you or your codes. There's no analytics and no crash reporting."
+    },
+    {
+        q: 'Do I need an Apple Watch?',
+        a: "No. The iPhone app and its lock screen and home screen widget work on their own. The watch app is there if you have a watch, and it's where Knock earns its keep."
+    },
+    {
+        q: 'Will it run on my phone?',
+        a: 'iPhone with iOS 17 or later. The watch app needs watchOS 10 or later. There is no Android version.'
+    }
+];
+
+const shots = [
+    { file: 'watch-and-phone', title: 'Set up on the phone, use on the wrist', text: 'Add cards on your iPhone. They show up on your Apple Watch on their own.', alt: 'Knock poster titled Set it up on your iPhone, use it on your wrist, showing the card list on an iPhone with an Apple Watch in front of it showing the codes for Building A' },
+    { file: 'away-and-arrived', title: 'Out and about, then arrived', text: 'Away from a saved place, the watch shows your two favorites. Get there and that place takes over.', alt: 'Knock poster titled Get to the door, the code is already there, showing one Apple Watch with starred codes when out and about, and another showing the codes for Building A when arrived' },
+    { file: 'list', title: 'Your cards', text: 'An icon and a name for each one. Tap a card for its code.', alt: 'Knock card list on an iPhone: Building A front door, Building A elevator, Corner Cafe bathroom, My licence plate, Driver\'s licence and more, each with a colored icon' },
+    { file: 'code', title: 'Big code, easy change', text: 'The code fills the screen. Change Code is right underneath.', alt: 'Knock card screen for Building A front door showing the code 4471 in large numbers, a Change Code button and a map of the saved place' },
+    { file: 'change-code', title: 'Changing a code', text: 'The box starts empty with the old code shown faintly, so the new one goes straight in.', alt: 'Knock Change Code screen with the new code 5823 being typed and the old code 4471 shown faintly underneath' },
+    { file: 'widget', title: 'Codes Here widget', text: 'Shows the codes for the saved place you are closest to, on the lock screen or home screen.', alt: 'Knock Codes Here widget on an iPhone home screen showing Building A with its front door code 4471 and elevator code 2290' }
+];
+
+const watchShots = [
+    { file: 'watch-nearby', title: 'Nearby codes', text: 'The codes for where you are standing, at the top.', alt: 'Apple Watch showing Knock with Work, Home and All buttons and the codes for Building A front door and elevator' },
+    { file: 'watch-code', title: 'One code, big', text: 'Tap a card to see it large. Change is one tap away.', alt: 'Apple Watch showing the Building A front door code 4471 in large numbers with a Change button' },
+    { file: 'watch-numberpad', title: 'Change it on the watch', text: 'A number pad made for a wrist.', alt: 'Apple Watch showing a number pad with the digits 0 to 9 for typing a new code' },
+    { file: 'watch-favorites', title: 'Favorites', text: 'Two starred codes show whenever you are not at a saved place.', alt: 'Apple Watch showing two starred favorite codes, a licence plate and an escalator controller PIN' }
+];
+
+const pageStructuredData = {
+    '@context': 'https://schema.org',
+    '@graph': [
+        {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL + '/' },
+                { '@type': 'ListItem', position: 2, name: 'Knock', item: SITE_URL + '/knock/' }
+            ]
+        },
+        {
+            '@type': 'FAQPage',
+            mainEntity: faqs.map(({ q, a }) => ({
+                '@type': 'Question',
+                name: q,
+                acceptedAnswer: { '@type': 'Answer', text: a }
+            }))
+        }
+    ]
+};
+---
+
+<Layout
+    title="Knock - Code Keeper | Door Codes on Your iPhone and Apple Watch"
+    description="Knock keeps your door, gate and lockbox codes and shows the right one on your Apple Watch when you arrive. Free, no account, no ads. Codes stay on your devices."
+    ogImage={APP_ICON}
+    twitterCard="summary_large_image"
+    smartAppId="6841531644"
+    datePublished="2026-12-02"
+    mainEntityId={SITE_URL + "/#knock"}
+>
+    <script slot="head" type="application/ld+json" set:html={JSON.stringify(pageStructuredData)} />
+
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" class="text-sm text-muted pt-6">
+        <ol class="flex items-center gap-2">
+            <li><a href="/" class="hover:text-ink transition-colors">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li class="text-body">Knock</li>
+        </ol>
+    </nav>
+
+    <!-- Hero -->
+    <section class="relative py-12 sm:py-16">
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute top-10 left-10 w-32 h-32 bg-amber-400 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-10 right-10 w-40 h-40 bg-orange-400 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="relative flex flex-col md:flex-row md:flex-wrap md:justify-center items-center gap-8 md:gap-12">
+            <img src={APP_ICON} alt="Knock app icon: a white door with an amber knob and a small keypad, on an amber background" width="180" height="180" class="w-32 h-32 md:w-44 md:h-44 rounded-3xl shadow-2xl flex-shrink-0" />
+            <div class="flex-1 max-w-full text-center md:text-left">
+                <h1 class="text-4xl sm:text-5xl font-bold mb-3 text-ink">
+                    Knock
+                </h1>
+                <p class="text-xl sm:text-2xl text-amber-700 font-medium mb-4">Door codes on your wrist.</p>
+                <p class="text-body max-w-2xl mb-6 text-lg">
+                    Knock holds the codes you keep texting to yourself. Door codes, gate codes, the PIN for an
+                    escalator controller, the bathroom code at the coffee shop. Save the place, and when you get
+                    there the right code is already on your Apple Watch. Free, no account, no ads.
+                </p>
+                <div class="flex flex-wrap gap-3 justify-center md:justify-start">
+                    <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" class="inline-block transition-transform duration-200 hover:scale-105" aria-label="Download Knock on the App Store"><img src="/images/appstore-badge.svg" alt="Download on the App Store" class="h-14 w-auto" loading="lazy" /></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick badges -->
+    <section class="flex flex-wrap gap-2 justify-center md:justify-start mb-12">
+        <span class="px-3 py-1 bg-amber-500/20 text-amber-800 rounded-full text-sm">iPhone &amp; Apple Watch</span>
+        <span class="px-3 py-1 bg-amber-500/20 text-amber-800 rounded-full text-sm">Free</span>
+        <span class="px-3 py-1 bg-amber-500/20 text-amber-800 rounded-full text-sm">No ads</span>
+        <span class="px-3 py-1 bg-amber-500/20 text-amber-800 rounded-full text-sm">No account</span>
+        <span class="px-3 py-1 bg-amber-500/20 text-amber-800 rounded-full text-sm">No tracking</span>
+        <span class="px-3 py-1 bg-amber-500/20 text-amber-800 rounded-full text-sm">Codes stay on your devices</span>
+    </section>
+
+    <!-- What it does -->
+    <section class="mb-16">
+        <h2 class="text-3xl font-bold mb-3 text-center md:text-left">What it does</h2>
+        <p class="text-muted mb-8 text-center md:text-left">It&apos;s a plain utility that does one job. That job comes up every day.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+            <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
+                <h3 class="text-xl font-bold mb-2 text-amber-700">Codes where you are</h3>
+                <p class="text-body">Give a card a place: the office, the gym, your mom&apos;s building. When you arrive, the Codes Here widget on your lock screen or home screen switches to that place&apos;s codes, and your Apple Watch puts them at the top. Walk off and it switches again. Want a buzz on your wrist when you get there? That&apos;s one switch in Settings, and it&apos;s off until you turn it on.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
+                <h3 class="text-xl font-bold mb-2 text-amber-700">On your wrist</h3>
+                <p class="text-body">Put Knock on your watch face and the code is a glance away at the door. Star two favorites and they show whenever you aren&apos;t at a saved place. A Work, Home and All switch sits at the top of the watch app. Codes change all the time, so you can change one right on the watch with a big number pad. It syncs back to your iPhone.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
+                <h3 class="text-xl font-bold mb-2 text-amber-700">Big, readable codes</h3>
+                <p class="text-body">Tap a card and the code fills the screen, big enough to read at arm&apos;s length. It&apos;s set in Atkinson Hyperlegible, a typeface from the Braille Institute, so a zero and the letter O, or a 1 and a lowercase L, can&apos;t be mixed up at a keypad in the rain.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
+                <h3 class="text-xl font-bold mb-2 text-amber-700">Cards, icons and categories</h3>
+                <p class="text-body">Every code is a card with a name, an icon and, if you like, a place. There are 36 icons, so a door code doesn&apos;t look like a licence plate. Sort A to Z, by place, by kind or by category, or hold and drag them into your own order. Home and Work are built in and you can add your own.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
+                <h3 class="text-xl font-bold mb-2 text-amber-700">Siri and search</h3>
+                <p class="text-body">Say &quot;Knock gym code&quot; or search your iPhone, and Knock opens right on that card. Siri and search only ever see a card&apos;s name, never the code.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
+                <h3 class="text-xl font-bold mb-2 text-amber-700">Locked, and kept to itself</h3>
+                <p class="text-body">The iPhone app opens with Face ID or your passcode and covers your codes in the app switcher. They&apos;re stored in the Keychain on your devices. There&apos;s no account, no cloud copy, no ads and no tracking.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- See it in action -->
+    <section class="mb-16">
+        <h2 class="text-3xl font-bold mb-3 text-center md:text-left">See it in action</h2>
+        <p class="text-muted mb-8 text-center md:text-left text-sm">On the iPhone first, then on the watch.</p>
+
+        <!-- Mobile: horizontal snap-scroll. Desktop: 2-column / 3-column grid. -->
+        <div class="flex snap-x snap-mandatory overflow-x-auto gap-4 -mx-6 px-6 pb-4 sm:mx-0 sm:px-0 sm:grid sm:grid-cols-2 sm:gap-6 sm:overflow-visible lg:grid-cols-3">
+            {shots.map((s) => (
+                <figure class="snap-center flex-shrink-0 w-72 sm:w-auto">
+                    <picture><source srcset={`/images/screenshots/knock/${s.file}.webp`} type="image/webp" /><img
+                        src={`/images/screenshots/knock/${s.file}.jpg`}
+                        alt={s.alt}
+                        width="800"
+                        height="1738"
+                        loading="lazy"
+                        decoding="async"
+                        class="w-full rounded-2xl shadow-xl border border-line"
+                    /></picture>
+                    <figcaption class="mt-3 text-amber-700 font-semibold text-sm">{s.title}</figcaption>
+                    <p class="text-xs text-muted mt-1">{s.text}</p>
+                </figure>
+            ))}
+        </div>
+
+        <h3 class="text-2xl font-bold mt-12 mb-6 text-center md:text-left">On your Apple Watch</h3>
+        <div class="grid grid-cols-2 gap-4 sm:gap-6 sm:grid-cols-4">
+            {watchShots.map((s) => (
+                <figure>
+                    <picture><source srcset={`/images/screenshots/knock/${s.file}.webp`} type="image/webp" /><img
+                        src={`/images/screenshots/knock/${s.file}.jpg`}
+                        alt={s.alt}
+                        width="416"
+                        height="496"
+                        loading="lazy"
+                        decoding="async"
+                        class="w-full rounded-3xl shadow-xl border border-line"
+                    /></picture>
+                    <figcaption class="mt-3 text-amber-700 font-semibold text-sm">{s.title}</figcaption>
+                    <p class="text-xs text-muted mt-1">{s.text}</p>
+                </figure>
+            ))}
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="mb-16">
+        <h2 class="text-3xl font-bold mb-8 text-center md:text-left">Frequently asked questions</h2>
+        <div class="space-y-3">
+            {faqs.map(({ q, a }) => (
+                <details class="p-5 transition-all bg-white border border-line rounded-2xl group hover:shadow-md">
+                    <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-semibold text-lg">
+                        <span>{q}</span>
+                        <svg class="flex-shrink-0 w-8 h-8 p-1.5 transition-transform duration-300 rounded-full bg-[#efeff2] text-muted group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </summary>
+                    <p class="mt-3 text-body">{a}</p>
+                </details>
+            ))}
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="text-center mb-16 bg-gradient-to-br from-amber-500/15 to-orange-500/15 rounded-3xl p-8 md:p-12 border border-amber-400/20">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-4">Get Knock</h2>
+        <p class="text-body text-lg mb-8 max-w-2xl mx-auto">Free, with no ads. On iPhone and Apple Watch.</p>
+        <div class="flex flex-wrap gap-3 justify-center">
+            <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" class="inline-block transition-transform duration-200 hover:scale-105" aria-label="Download Knock on the App Store"><img src="/images/appstore-badge.svg" alt="Download on the App Store" class="h-14 w-auto" loading="lazy" /></a>
+        </div>
+        <p class="mt-6 text-sm text-muted">Or browse <a href="/" class="text-amber-700 hover:text-amber-900 underline">all Artificial Igknorance apps</a>.</p>
+    </section>
+</Layout>

@@ -99,6 +99,16 @@
 .home .tint-lithium{background:linear-gradient(160deg,#dcf3f1,#b3e0dc)}
 .home .tint-lists{background:linear-gradient(160deg,#e3f6f2,#bfe8df)}
 .home .tint-junk{background:linear-gradient(160deg,#ffe8bf,#ffc065)}
+.home .tint-knock{background:linear-gradient(160deg,#fdf0d8,#f6d9a6)}
+/* A seventh tile would sit alone in the last row, so Knock runs the full width: posters on the left, words on the right. Stacked (still full width) from 721px, and like the others below that. */
+@media (min-width:721px){.home .tile.wide{grid-column:1/-1}}
+@media (min-width:901px){
+.home .tile.wide{flex-direction:row;align-items:stretch}
+.home .tile.wide .media.full{width:46%;flex:none;align-items:center;padding:30px 5%}
+.home .tile.wide .tile-body{justify-content:center;padding:36px 44px;gap:18px}
+.home .tile.wide .id img{width:60px;height:60px}
+.home .tile.wide .tile-body p.desc{font-size:1.0625rem}
+}
 .home .tile-body{padding:26px 28px 28px;display:flex;flex-direction:column;gap:14px;flex:1}
 .home .id{display:flex;align-items:center;gap:14px}
 .home .id img{width:52px;height:52px;border-radius:12px;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.18)}

@@ -18,7 +18,7 @@ const faqs = [
     },
     {
         q: 'Are the apps available outside the United States?',
-        a: 'Yes, in most countries. The Watcher apps support 10 or more currencies with live prices. Everything is built for iPhone. Escalator Field Command, RidgePacker, Family Lists and Junkyard Titans also run on iPad. Escalator Field Command, Family Lists and Junkyard Titans are on Android too.'
+        a: 'Yes, in most countries. The Watcher apps support 10 or more currencies with live prices. Everything is built for iPhone. Escalator Field Command, RidgePacker, Family Lists and Junkyard Titans also run on iPad. Knock has an Apple Watch app too. Escalator Field Command, Family Lists and Junkyard Titans are on Android too.'
     },
     {
         q: 'What does "Artificial Igknorance" mean?',
@@ -123,6 +123,21 @@ const everyday = [
             ['jt-arena', 'Junkyard Titans poster titled Beat Preston, showing two robots facing off in the Arena with Attack and Guard buttons', 640, 1391]
         ],
         desc: 'Every line you crush in this block puzzle pays out in robot parts, and the robots you build fight in the Arena. Trade with friends, collect cards. Free, no ads. iPhone, iPad and Android.'
+    },
+    {
+        id: 'knock',
+        name: 'Knock',
+        tag: 'Door codes on your wrist',
+        page: '/knock/',
+        store: 'https://apps.apple.com/us/app/knock-code-keeper/id6841531644',
+        icon: 'knock',
+        tint: 'knock',
+        wide: true,
+        shots: [
+            ['knock-poster-1', 'Knock poster titled Set it up on your iPhone, use it on your wrist, showing the card list on an iPhone with an Apple Watch in front of it', 640, 1391],
+            ['knock-poster-2', 'Knock poster titled Get to the door, the code is already there, showing one Apple Watch with starred codes and another showing the codes for the place you have arrived at', 640, 1391]
+        ],
+        desc: 'Door codes, gate codes and PINs, kept on your iPhone and shown on your Apple Watch when you get to the door. Save a place with a code and the right one is waiting. Free, no account, no ads.'
     }
 ];
 
@@ -202,10 +217,10 @@ const watchers = [
             </div>
             <div class="wrap">
                 <div class="stats">
-                    <div class="stat"><b>10</b><span>of 11 apps need no account</span></div>
+                    <div class="stat"><b>11</b><span>of 12 apps need no account</span></div>
                     <div class="stat"><b>0</b><span>ad trackers inside</span></div>
                     <div class="stat"><b>0</b><span>ads in any app</span></div>
-                    <div class="stat"><b>11</b><span>apps, all free to download</span></div>
+                    <div class="stat"><b>12</b><span>apps, all free to download</span></div>
                 </div>
             </div>
         </section>
@@ -259,11 +274,11 @@ const watchers = [
                     </article>
                 </div>
 
-                <div class="subhead" id="health"><h3>For everyday life</h3><p>Your health, your family, your gear, your bills and your downtime.</p></div>
+                <div class="subhead" id="health"><h3>For everyday life</h3><p>Your health, your family, your gear, your bills, your door codes and your downtime.</p></div>
                 <div class="grid2" style="margin-top:22px">
                     {
                         everyday.map((a) => (
-                            <article class="tile" id={a.id}>
+                            <article class={`tile${a.wide ? ' wide' : ''}`} id={a.id}>
                                 <div class={`media full tint-${a.tint}`}>
                                     {a.shots.map((s, i) => (
                                         <Shot name={s[0] as string} alt={s[1] as string} width={s[2] as number} height={s[3] as number} class={`poster ${i === 0 ? 'a' : 'b'}`} />

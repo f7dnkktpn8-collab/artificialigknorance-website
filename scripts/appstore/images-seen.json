@@ -131,5 +131,15 @@
       "PurpleSource211/v4/40/3d/34/403d34d0-b7e0-70ef-cb82-e725d69038bd/10_garage.png"
     ],
     "icon": "Purple221/v4/9c/1c/e7/9c1ce7ed-3373-0b3a-52b1-ac8826931dc3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png"
+  },
+  "knock": {
+    "pictures": [
+      "PurpleSource211/v4/a9/d8/17/a9d817f4-fafd-dc76-fb89-df93bbec3b05/1-list.png",
+      "PurpleSource211/v4/b7/e6/9b/b7e69b96-01da-9392-088d-d72210d0e9d7/2-code.png",
+      "PurpleSource221/v4/76/32/e2/7632e2b9-b3ec-76bc-7154-d35a6d08305e/3-change.png",
+      "PurpleSource221/v4/ee/8a/4f/ee8a4f26-ef2d-813b-975a-2f36923e474a/4-widget.png",
+      "PurpleSource211/v4/59/cb/79/59cb796d-e5c6-1bf6-440e-89f3fd131835/5-icons.png"
+    ],
+    "icon": "Purple211/v4/58/d4/c3/58d4c31a-2fbb-841e-fe69-741ea88d54bd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png"
   }
 }
