@@ -37,7 +37,7 @@ export const PRICING: Record<string, AppPricing> = {
     'silver-watcher':  { monthly: '$1.99', yearly: '$9.99', trialDays: 3, trialScope: 'both' },
     'copper-watcher':  { monthly: '$1.99', yearly: '$9.99', trialDays: 7, trialScope: 'both' },
     'lithium-watcher': { monthly: '$1.99', yearly: '$9.99', trialDays: 7, trialScope: 'both' },
-    'ridgepacker':     { monthly: null,    yearly: null,     trialDays: 3, trialScope: 'both' },
+    // RidgePacker: every feature free since v2.1.8 (Dec 2026), no subscription, so no entry.
     'escalator-field-command': {
         monthly: null,
         yearly: null,
