@@ -14,11 +14,11 @@ const faqs = [
     },
     {
         q: 'Is my data really private?',
-        a: 'Yes. There are no advertising trackers and no third-party analytics, and nothing is sold. Most apps keep everything on your device, and backing up or exporting is something you trigger yourself. The exceptions are the AI features (the Clock-In coach, and photo scanning in HealthTrail Medical and SnapLedger), the shared lists in Family Lists, and the online parts of Junkyard Titans. The privacy section names each one, and the Privacy Policy has the detail.'
+        a: 'Yes. There are no advertising trackers and no third-party analytics, and nothing is sold. Most apps keep everything on your device, and backing up or exporting is something you trigger yourself. The exceptions are the AI features (photo scanning in HealthTrail Medical and SnapLedger), the shared lists in Family Lists, the online parts of Junkyard Titans, and the encrypted backup Knock keeps in your own iCloud. The privacy section names each one, and the Privacy Policy has the detail.'
     },
     {
         q: 'Are the apps available outside the United States?',
-        a: 'Yes, in most countries. The Watcher apps support 10 or more currencies with live prices. Everything is built for iPhone. Escalator Field Command, RidgePacker, Family Lists and Junkyard Titans also run on iPad. Knock has an Apple Watch app too. Escalator Field Command, Family Lists and Junkyard Titans are on Android too.'
+        a: 'Yes, in most countries. The Watcher apps support 10 or more currencies with live prices. Everything is built for iPhone. Escalator Field Command, Oh Good, A Quiz, RidgePacker, Family Lists and Junkyard Titans also run on iPad. Knock has an Apple Watch app too. Escalator Field Command, Family Lists and Junkyard Titans are on Android too.'
     },
     {
         q: 'What does "Artificial Igknorance" mean?',
@@ -38,62 +38,6 @@ const faqStructuredData = {
 
 // Each shot is [file name in /images/home/, alt text, width, height].
 const everyday = [
-    {
-        id: 'healthtrail-medical',
-        name: 'HealthTrail Medical',
-        tag: 'Your complete health timeline',
-        page: '/healthtrail-medical/',
-        store: 'https://apps.apple.com/us/app/healthtrail-medical/id6758072258',
-        icon: 'healthtrail-medical',
-        tint: 'health',
-        shots: [
-            ['health-timeline', 'HealthTrail Medical timeline screen', 640, 1391],
-            ['health-meds', 'HealthTrail Medical medications screen', 640, 1391]
-        ],
-        desc: 'A medical memory for the whole family. Every appointment, medication and vaccine on one visual timeline, with optional photo scanning that fills in the details for you.'
-    },
-    {
-        id: 'clock-in-everyday',
-        name: 'Clock-In Everyday',
-        tag: 'Your new full time job is your body',
-        page: '/clock-in-everyday/',
-        store: 'https://apps.apple.com/us/app/clock-in-everyday/id6791800212',
-        icon: 'clock-in-everyday',
-        tint: 'clock',
-        shots: [
-            ['clock-poster-1', 'Clock-In Everyday poster: your whole day in one ring, showing the dashboard with a Grind ring and a rest score', 640, 1391],
-            ['clock-poster-2', 'Clock-In Everyday poster: watch your weights climb, showing the Progress screen with a day streak and lift increases', 640, 1391]
-        ],
-        desc: 'Daily coached workouts for people over 50. A morning readiness score from Apple Health shapes a session around how you actually slept and recovered.'
-    },
-    {
-        id: 'ridgepacker',
-        name: 'RidgePacker',
-        tag: 'Hiking and backpacking gear',
-        page: '/ridgepacker/',
-        store: 'https://apps.apple.com/us/app/ridgepacker/id6766699306',
-        icon: 'ridgepacker',
-        tint: 'ridge',
-        shots: [
-            ['ridge-trips', 'RidgePacker trips screen', 640, 1391],
-            ['ridge-catalog', 'RidgePacker gear catalog screen', 640, 1391]
-        ],
-        desc: 'Catalog every piece of gear with a photo and a weight, then build a packing list for any trip. Track your packed weight and keep a permanent Everyday Carry list. iPhone and iPad.'
-    },
-    {
-        id: 'snapledger',
-        name: 'SnapLedger ø',
-        tag: 'Bills and subscriptions tracker',
-        page: '/snapledger/',
-        store: 'https://apps.apple.com/ca/app/snapledger-%C3%B8/id6759497982',
-        icon: 'snapledger',
-        tint: 'snap',
-        shots: [
-            ['snap-overview', 'SnapLedger household bills screen', 640, 1391],
-            ['snap-subs', 'SnapLedger subscriptions screen', 640, 1391]
-        ],
-        desc: 'Take a photo of a bill and the details fill themselves in. Sort subscriptions by category and watch the household total move month to month. No bank login anywhere.'
-    },
     {
         id: 'family-lists',
         name: 'Family Lists',
@@ -125,6 +69,48 @@ const everyday = [
         desc: 'Every line you crush in this block puzzle pays out in robot parts, and the robots you build fight in the Arena. Trade with friends, collect cards. Free, no ads. iPhone, iPad and Android.'
     },
     {
+        id: 'healthtrail-medical',
+        name: 'HealthTrail Medical',
+        tag: 'Your complete health timeline',
+        page: '/healthtrail-medical/',
+        store: 'https://apps.apple.com/us/app/healthtrail-medical/id6758072258',
+        icon: 'healthtrail-medical',
+        tint: 'health',
+        shots: [
+            ['health-timeline', 'HealthTrail Medical timeline screen', 640, 1391],
+            ['health-meds', 'HealthTrail Medical medications screen', 640, 1391]
+        ],
+        desc: 'A medical memory for the whole family. Every appointment, medication and vaccine on one visual timeline, with optional photo scanning that fills in the details for you.'
+    },
+    {
+        id: 'ridgepacker',
+        name: 'RidgePacker',
+        tag: 'Hiking and backpacking gear',
+        page: '/ridgepacker/',
+        store: 'https://apps.apple.com/us/app/ridgepacker/id6766699306',
+        icon: 'ridgepacker',
+        tint: 'ridge',
+        shots: [
+            ['ridge-trips', 'RidgePacker trips screen', 640, 1391],
+            ['ridge-catalog', 'RidgePacker gear catalog screen', 640, 1391]
+        ],
+        desc: 'Catalog every piece of gear with a photo and a weight, then build a packing list for any trip. Track your packed weight and keep a permanent Everyday Carry list. iPhone and iPad.'
+    },
+    {
+        id: 'snapledger',
+        name: 'SnapLedger ø',
+        tag: 'Bills and subscriptions tracker',
+        page: '/snapledger/',
+        store: 'https://apps.apple.com/ca/app/snapledger-%C3%B8/id6759497982',
+        icon: 'snapledger',
+        tint: 'snap',
+        shots: [
+            ['snap-overview', 'SnapLedger household bills screen', 640, 1391],
+            ['snap-subs', 'SnapLedger subscriptions screen', 640, 1391]
+        ],
+        desc: 'Take a photo of a bill and the details fill themselves in. Sort subscriptions by category and watch the household total move month to month. No bank login anywhere.'
+    },
+    {
         id: 'knock',
         name: 'Knock',
         tag: 'Door codes on your wrist',
@@ -132,7 +118,6 @@ const everyday = [
         store: 'https://apps.apple.com/us/app/knock-code-keeper/id6841531644',
         icon: 'knock',
         tint: 'knock',
-        wide: true,
         shots: [
             ['knock-poster-1', 'Knock poster titled Set it up on your iPhone, use it on your wrist, showing the card list on an iPhone with an Apple Watch in front of it', 640, 1391],
             ['knock-poster-2', 'Knock poster titled Get to the door, the code is already there, showing one Apple Watch with starred codes and another showing the codes for the place you have arrived at', 640, 1391]
@@ -193,7 +178,7 @@ const watchers = [
     title="Escalator Field Command: iOS and Android App for Escalator Mechanics | Artificial Igknorance"
     description="Escalator Field Command is an iOS and Android app for escalator mechanics: routes, Category 1 testing, SSPI compliance, inspections. Plus privacy-first apps for health, finance and more by Artificial Igknorance."
     ogTitle="Artificial Igknorance | Privacy-first apps"
-    ogDescription="Privacy-first apps. No ads, almost no accounts, and your data stays on your phone unless we say otherwise. Tools for health, family, finance, hiking and the escalator industry, plus a robot puzzle game."
+    ogDescription="Privacy-first apps. No ads, almost no accounts, and your data stays on your phone unless we say otherwise. Tools for health, family, finance, hiking and the elevator and escalator trade, plus a robot puzzle game."
     contained={false}
 >
     <link slot="head" rel="preload" as="image" href="/images/home/efc-dashboard.webp" type="image/webp" fetchpriority="high" />
@@ -272,13 +257,24 @@ const watchers = [
                             <div class="phone f2"><Shot name="efc-shutdown" width={368} height={800} /></div>
                         </div>
                     </article>
+                    <article class="companion" id="oh-good-a-quiz">
+                        <img src="/images/oh-good-a-quiz-icon.webp" alt="" width="64" height="64" loading="lazy" />
+                        <div class="companion-text">
+                            <h3>Oh Good, A Quiz</h3>
+                            <p>Exam practice for elevator apprentices: 485 questions across Years 1 to 4, with the reason behind every answer. Free right now, no account.</p>
+                        </div>
+                        <div class="actions">
+                            <a class="badge" href="https://apps.apple.com/us/app/oh-good-a-quiz/id6837857538" target="_blank" rel="noopener noreferrer" aria-label="Download Oh Good, A Quiz on the App Store"><img src="/images/appstore-badge.svg" alt="Download on the App Store" width="120" height="40" loading="lazy" /></a>
+                            <a class="more" href="/oh-good-a-quiz/">Details &#8250;</a>
+                        </div>
+                    </article>
                 </div>
 
-                <div class="subhead" id="health"><h3>For everyday life</h3><p>Your health, your family, your gear, your bills, your door codes and your downtime.</p></div>
+                <div class="subhead" id="health"><h3>For everyday life</h3><p>Your family, your downtime, your health, your gear, your bills and your door codes.</p></div>
                 <div class="grid2" style="margin-top:22px">
                     {
                         everyday.map((a) => (
-                            <article class={`tile${a.wide ? ' wide' : ''}`} id={a.id}>
+                            <article class="tile" id={a.id}>
                                 <div class={`media full tint-${a.tint}`}>
                                     {a.shots.map((s, i) => (
                                         <Shot name={s[0] as string} alt={s[1] as string} width={s[2] as number} height={s[3] as number} class={`poster ${i === 0 ? 'a' : 'b'}`} />
@@ -368,7 +364,7 @@ const watchers = [
                         <div class="fine-body" id="fine-body">
                             <div>
                                 <p>
-                                    <b>The exceptions, stated plainly.</b> The AI coach in Clock-In Everyday sends your readiness, goals and notes to a secure server so it can write today's session. Nothing is kept afterward and nothing is tied to an account. Optional AI scanning in HealthTrail Medical and SnapLedger sends the photo or file you chose to an AI provider to read it, and it is not used to train their models. Family Lists keeps your shared lists on our server, because that's how they reach your family, and only people in your family or household can see them. Junkyard Titans keeps a random game ID, your game-made name and your progress on our server so friends and trading work. The full detail is in the <a href="/privacy/">Privacy Policy</a>.
+                                    <b>The exceptions, stated plainly.</b> Optional AI scanning in HealthTrail Medical and SnapLedger sends the photo or file you chose to an AI provider to read it, and it is not used to train their models. Family Lists keeps your shared lists on our server, because that's how they reach your family, and only people in your family or household can see them. Junkyard Titans keeps a random game ID, your game-made name and your progress on our server so friends and trading work. Knock keeps an encrypted backup of your codes in your own iCloud Keychain, which we can't read and you can switch off. The full detail is in the <a href="/privacy/">Privacy Policy</a>.
                                 </p>
                             </div>
                         </div>
@@ -470,7 +466,7 @@ const watchers = [
                     <h2>Find them all on the App Store.</h2>
                     <p>Questions, a bug, or an idea for the next app? Write to <a class="mail" href="mailto:info@artificialigknorance.com">info@artificialigknorance.com</a>, or find @igknorance on X.</p>
                     <div class="row">
-                        <a class="badge" href="https://apps.apple.com/us/developer/mike-dangerfield/id1588904052" target="_blank" rel="noopener noreferrer" aria-label="Download on the App Store"><img src="/images/appstore-badge.svg" alt="Download on the App Store" /></a>
+                        <a class="badge" href="https://apps.apple.com/us/developer/mike-dangerfield/id1862060736" target="_blank" rel="noopener noreferrer" aria-label="Download on the App Store"><img src="/images/appstore-badge.svg" alt="Download on the App Store" /></a>
                         <a class="mail" href="https://x.com/igknorance" target="_blank" rel="noopener noreferrer">@igknorance on X</a>
                     </div>
                 </div>

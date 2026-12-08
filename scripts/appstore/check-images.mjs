@@ -41,9 +41,6 @@ const APPS = {
   'healthtrail-medical': { id: '6758072258', cc: 'us', dir: 'healthtrail', icon: 'healthtrail-medical',
     slots: [{ skip: 'cover poster; repeats the page header and would leave one picture alone in the last row' },
       'timeline', 'metrics', 'trends', 'medications', 'family', 'allergies', 'insurance', 'scan', 'private'] },
-  'clock-in-everyday': { id: '6791800212', cc: 'us', dir: 'clock-in-everyday', icon: 'clock-in-everyday',
-    slots: [{ skip: 'cover poster; repeats the page header and would leave one picture alone in the last row' },
-      'dashboard', 'workout-today', 'gym-machines', 'progress', 'voice-log', 'supplements'] },
   'snapledger': { id: '6759497982', cc: 'ca', dir: 'snapledger', icon: 'snapledger',
     slots: ['bills-overview', 'subscriptions', 'bill-detail', 'trends', 'bills-list', 'subs-watched'] },
   'copper-watcher': { id: '6757655923', cc: 'us', dir: 'copper-watcher', icon: 'copper-watcher',
@@ -62,14 +59,12 @@ const APPS = {
   'junkyard-titans': { id: '6826464717', cc: 'us', dir: 'junkyard-titans', icon: 'junkyard-titans',
     slots: [{ skip: 'collage cover; repeats the page header and would leave one picture alone in the last row' },
       'crusher', 'trading', 'binder', 'crates', 'arena', 'robots', 'market', 'warehouse', 'garage'] },
-  // Knock: the store shows 5 plain screens today. The site also carries the two lead posters
-  // (watch-and-phone, away-and-arrived) from Knock's project folder, queued for the store's next
-  // version. When the store gets them the picture count changes (5 -> 7): put the two posters
-  // first in this list, add them to TILES as slots 1 and 2, then run --accept knock.
-  // The four watch screens (watch-*.jpg) are not in Apple's lookup, so this script cannot track them.
+  // The four Knock watch screens (watch-*.jpg) are not in Apple's lookup, so this script cannot track them.
   'knock': { id: '6841531644', cc: 'us', dir: 'knock', icon: 'knock',
-    slots: ['list', 'code', 'change-code', 'widget',
+    slots: ['watch-and-phone', 'away-and-arrived', 'list', 'code', 'change-code', 'widget',
       { skip: 'plain grid of icons; leaving it off keeps the gallery at six pictures, two full rows' }] },
+  'oh-good-a-quiz': { id: '6837857538', cc: 'us', dir: 'oh-good-a-quiz', icon: 'oh-good-a-quiz',
+    slots: ['home', 'question', 'answer', 'final-exam'] },
 };
 
 // Homepage tiles that reuse an App Store picture: tile file -> [app, slot number]
@@ -80,12 +75,12 @@ const TILES = {
   'ridge-catalog': ['ridgepacker', 1],
   'snap-overview': ['snapledger', 1],
   'snap-subs': ['snapledger', 6],
-  'clock-poster-1': ['clock-in-everyday', 2],
-  'clock-poster-2': ['clock-in-everyday', 5],
   'fl-poster-groceries': ['family-lists', 2],
   'fl-poster-gifts': ['family-lists', 3],
   'jt-crusher': ['junkyard-titans', 2],
   'jt-arena': ['junkyard-titans', 6],
+  'knock-poster-1': ['knock', 1],
+  'knock-poster-2': ['knock', 2],
 };
 
 const args = process.argv.slice(2);

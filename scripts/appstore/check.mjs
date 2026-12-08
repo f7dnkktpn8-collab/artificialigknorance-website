@@ -34,7 +34,8 @@ const APPS = [
   { name: 'RidgePacker',             id: '6766699306', cc: 'us', page: 'src/pages/ridgepacker.astro' },
   { name: 'Family Lists',            id: '6813696329', cc: 'us', page: 'src/pages/family-lists/index.astro' },
   { name: 'Junkyard Titans',         id: '6826464717', cc: 'us', page: 'src/pages/junkyard-titans.astro' },
-  { name: 'Knock - Code Keeper',     id: '6841531644', cc: 'us', page: 'src/pages/knock.astro' }
+  { name: 'Knock - Code Keeper',     id: '6841531644', cc: 'us', page: 'src/pages/knock.astro' },
+  { name: 'Oh Good, A Quiz',         id: '6837857538', cc: 'us', page: 'src/pages/oh-good-a-quiz.astro' }
 ];
 
 async function fetchApp({ id, cc }) {

@@ -44,8 +44,7 @@ export const PRICING: Record<string, AppPricing> = {
         trialDays: 30,
         trialScope: null,
         trialText: 'Pro includes a one-month free trial.'
-    },
-    'clock-in-everyday': { monthly: '$1.99', yearly: '$9.99', trialDays: 7, trialScope: 'both' }
+    }
 };
 
 /** Human-readable trial sentence for use in FAQ copy. Returns "" when no trial. */

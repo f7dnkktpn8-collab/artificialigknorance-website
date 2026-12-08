@@ -20,7 +20,7 @@ Live at https://artificialigknorance.com.
   MobileApplication; the Escalator page adds the Field Guide VideoObject).
   There is deliberately no Person entry (no author name on the site).
 - Pages: `index.astro`, `escalator-field-command.astro`,
-  `healthtrail-medical.astro`, `clock-in-everyday.astro`,
+  `healthtrail-medical.astro`, `oh-good-a-quiz.astro`,
   `snapledger.astro`, `gold-watcher.astro`, `silver-watcher.astro`,
   `copper-watcher.astro`, `lithium-watcher.astro`, `ridgepacker.astro`,
   `elevator-code-answers.astro` (SEO landing page targeting A17.1/A17.2/
@@ -66,7 +66,6 @@ Live at https://artificialigknorance.com.
 | --- | --- | --- | --- | --- |
 | Escalator Field Command | 6756789866 | us | blue/cyan | **SEO priority, first in homepage list** |
 | HealthTrail Medical | 6758072258 | us | emerald/teal | shipping |
-| Clock-In Everyday | 6791800212 | us | orange/teal | shipping |
 | SnapLedger ø | 6759497982 | **ca** | green | shipping |
 | Copper Watcher (Cu) | 6757655923 | us | amber | shipping |
 | Gold Watcher (Au) | 6758283387 | us | yellow | shipping |
@@ -76,22 +75,31 @@ Live at https://artificialigknorance.com.
 | Family Lists | 6813696329 | us | teal | shipping (also Google Play) |
 | Junkyard Titans | 6826464717 | us | amber | shipping (also Google Play) |
 | Knock - Code Keeper | 6841531644 | us | amber | live 2026-12-02 (iPhone + Apple Watch, free) |
+| Oh Good, A Quiz | 6837857538 | us | hard-hat yellow/navy | live 2026-12-07 (iPhone + iPad, free for now) |
+
+**Not on the site on purpose:** Clock-In Everyday (6791800212; Mike, 2026-12-07:
+"remove clock-in"; still on the App Store, so `privacy.astro` keeps covering its AI
+coach, and `/clock-in-everyday/` redirects home) and Elevator Field Command
+(6758823711; unfinished and password-gated per its own store text, Mike was told
+and did not ask for it). Don't re-add either without him asking.
 
 Currently 12 apps. The count appears on the homepage proof strip ("12 apps,
 all free to download" and "11 of 12 apps need no account") and on the
-`/about/` page ("Twelve apps live on the App Store today, across ten
-areas" and "All twelve apps are free to download. Eleven of them need no
-account"). Update those whenever the catalog changes. Only Family Lists
-needs an account, so never write "no accounts" for the whole brand.
+`/about/` page ("Twelve apps, all live on the App Store, across ten areas" and
+"All twelve apps are free to download. Eleven of them need no account").
+Update those whenever the catalog changes. Only Family Lists needs an account,
+so never write "no accounts" for the whole brand.
 
-Homepage layout (Daylight): hero + proof strip, then a dark featured band
-for Escalator Field Command (always first, SEO priority), then "For
-everyday life" (HealthTrail Medical, Clock-In Everyday, RidgePacker,
-SnapLedger, Family Lists, Junkyard Titans as a 2x3 grid of tiles, then Knock as a
-full-width seventh tile: `wide: true` on its entry, `.tile.wide` in `home.css`), then "The Watchers" (Gold, Silver,
-Copper, Lithium as a row of four). The tiles are driven by the `everyday`
-and `watchers` arrays at the top of `index.astro`: adding an app means
-adding an entry there (plus its screenshots in `public/images/home/`).
+Homepage layout (Daylight): hero + proof strip, then a dark featured band for
+Escalator Field Command (always first, SEO priority) with Oh Good, A Quiz as a
+slim `.companion` strip under it (kept small so it doesn't push the others
+down), then "For everyday life" as a 2x3 grid: Family Lists, Junkyard Titans,
+HealthTrail Medical, RidgePacker, SnapLedger, Knock (Mike, 2026-12-07: Family
+Lists and Junkyard Titans go up top, "they are more polished"), then "The
+Watchers" (Gold, Silver, Copper, Lithium as a row of four). The header menu,
+footer and About list follow the same order. The tiles are driven by the
+`everyday` and `watchers` arrays at the top of `index.astro`: adding an app
+means adding an entry there (plus its screenshots in `public/images/home/`).
 Old anchors still exist: `#apps`, `#industry`, `#health`, `#financial`,
 `#faq`, `#contact`, and one id per app.
 
@@ -155,7 +163,11 @@ Old anchors still exist: `#apps`, `#industry`, `#health`, `#financial`,
   against the apps' relay servers). HealthTrail Medical and SnapLedger send a
   photo or file you choose to scan to a Cloudflare Worker, which passes it to
   OpenAI (the Worker stores nothing). The Clock-In Everyday coach sends context
-  to Anthropic. HealthTrail also sends a hashed device ID, app ID and trial
+  to Anthropic (the app is off the site but still covered by the privacy policy).
+  Knock keeps an encrypted backup of codes and places in the user's own iCloud
+  Keychain (on by default since 1.0.7), so never write that its codes never leave
+  the device. Oh Good, A Quiz collects nothing; it only downloads questions from
+  counterweightdispatch.com and checks for updates (revisit when payments go in). HealthTrail also sends a hashed device ID, app ID and trial
   start date to a database to stop repeat free trials. So never write
   "100% on-device", "never leaves your phone" or "nothing leaves the device"
   for those apps. Say records are stored on the device, and name the scan.
@@ -271,7 +283,7 @@ debug text or a typo.
   rebuilds the matching homepage tile and icon, and refreshes the list. It
   holds back, with a note, anything that needs a human eye: a changed picture
   count, a picture the site leaves off on purpose (the Family Lists,
-  Junkyard Titans, Clock-In and HealthTrail cover posters), and any picture marked as edited by hand (none since 20 Nov,
+  Junkyard Titans and HealthTrail cover posters), and any picture marked as edited by hand (none since 20 Nov,
   when Clock-In's new set replaced the hand-edited workout picture). `--accept <app>` marks an app as
   handled after a manual fix. The slot list at the top of the script is the
   map from App Store position to site file: keep it in step when a gallery
@@ -286,28 +298,23 @@ debug text or a typo.
 
 ## Current Session State
 
-Last updated: 2026-12-02: Knock (App Store id 6841531644, live today) has its
-page, homepage tile and menu entries built and tested on branch `knock-page`,
-waiting for Mike's "ship it". The Escalator and Family Lists picture refresh
-went live the same day (`d591a63`).
+Last updated: 2026-12-07: Oh Good, A Quiz page, the Knock page (updated for
+1.0.7), Clock-In's removal and the new app order are built and tested on branch
+`knock-page`, waiting for Mike's "ship it".
 
-**Current focus:** Knock on the site. Work copy: `../artificialigknorance-website-knock`
-(branch `knock-page`). Not on `main` yet.
+**Current focus:** getting that branch published. Work copy:
+`../artificialigknorance-website-knock` (branch `knock-page`). Not on `main` yet.
 
 **Last shipped:** the website is static, so "shipped" = pushed to `main` and
-Netlify auto-deploys. The last site change is `d591a63` (pushed 2026-12-02,
-Mike said "ship it"): Escalator 3.9.8 (one new poster, two refreshed) and Family
-Lists 1.6.6 pictures, plus the Family Lists and RidgePacker icons. Verified
-live. RidgePacker's pictures were deliberately left alone (see Waiting on Mike).
-Before that: `bb7eecb` (pushed 2026-11-27, Mike said "Ship it"). At 640px and narrower the `.fine` box is one heading row
-with a turning chevron that opens in 0.2s; wider screens look as before. The
-script at the foot of `index.astro` closes it, so without scripts it stays
-open. The wording is the privacy disclosure: keep it. The phone view hides the
-bold lead-in inside the paragraph because the heading repeats it, so change the
-title in both places. In `home.css` leave `.privacy` on `overflow:clip` and its
-`::before` glow on `overflow-anchor:none`: without them the dark panel scrolled
-inside itself and the page jumped when the box opened. Verified live at 390px
-and 1280px.
+Netlify auto-deploys. The last site changes are `15768f7` (Monday description
+sync) and `d591a63` (2026-12-02, Escalator and Family Lists pictures and four
+icons). Before that `bb7eecb` (2026-11-27): at 640px and narrower the `.fine`
+box is one heading row with a turning chevron that opens in 0.2s. The script at
+the foot of `index.astro` closes it, so without scripts it stays open. The
+wording is the privacy disclosure. The phone view hides the bold lead-in inside
+the paragraph because the heading repeats it, so change the title in both
+places. In `home.css` leave `.privacy` on `overflow:clip` and its `::before`
+glow on `overflow-anchor:none`, or the page jumps when the box opens.
 
 **Earlier, still true (`91a9b3e`, 2026-11-22):** (1) the six "For everyday life" tiles use a
 new `.media.full` style in `home.css` (posters in normal flow, 45% wide each,
@@ -341,25 +348,19 @@ stay plain app screens inside drawn phone frames on purpose. Use
 could not publish alone because picture counts changed). Monday
 `weekly-appstore-website-sync` runs `npm ci` before its build as of 2026-11-18.
 
-**Uncommitted work queued for next ship:** Knock, committed on branch `knock-page`
-(not merged, not pushed): `src/pages/knock.astro`, a full-width Knock tile at the
-end of "For everyday life" (`wide: true`, `.tile.wide` and `.tint-knock` in
-`home.css`), header, footer, About list, JSON-LD entry in `Layout.astro`, counts
-now 12 apps and "11 of 12 need no account", homepage FAQ line about the watch app,
-Knock added to both Monday checks (`check.mjs`, `check-images.mjs`) with
-baselines saved. Page facts to keep: the store listing still shows 5 plain
-screens; the two lead posters (`watch-and-phone`, `away-and-arrived`, also the
-homepage tile) come from Knock's project folder and are queued for the store's
-next version. When the store gets them the picture check will say the count
-changed (5 to 7): put the posters first in its Knock slot list, add them to
-`TILES` as slots 1 and 2, then `--accept knock`. The four watch pictures
-(`watch-*.jpg`) cannot be tracked by Apple's lookup. The FAQ says a new iPhone
-starts empty (codes are kept on that one device); that is true today and Knock's
-own notes ask whether to add export. The privacy page already had a Knock
-paragraph (added by the Knock session, `6573264`).
+**Uncommitted work queued for next ship:** all committed on branch `knock-page`,
+not merged or pushed:
+- New `/oh-good-a-quiz/` and `/knock/` pages, both added to menus, About, search
+  data and both Monday checks.
+- Clock-In Everyday removed (page, tile, menus, pictures); old address redirects.
+- Family Lists and Junkyard Titans first in "For everyday life".
+- Privacy page: Knock paragraph now covers the iCloud backup, new quiz paragraph,
+  dated December 7, 2026.
+- Fixed the dead App Store developer link (now `id1862060736`) on the homepage,
+  About page and search data.
 
 **Waiting on Mike / open decisions:**
-- **Ship Knock.** Preview pictures were sent; needs his "ship it".
+- **Ship the `knock-page` branch.** Preview pictures sent 2026-12-07.
 - **RidgePacker pictures.** The store now has 8 posters (was 6): three new ones
   ("The whole trip, to the gram", "Every gram counted", "Watch it add up") and
   "Know what you carry" dropped. The page grid and captions need an 8-picture
@@ -405,8 +406,11 @@ HealthTrail uses this site's `/privacy/` page as its only privacy policy, and
 SnapLedger's App Store listing link switches when its 1.4.19 ships.)
 
 **Known issues / TODO:**
-- Clock-In Everyday is not in `scripts/appstore/check.mjs`, so the Monday sync never
-  looks at its description. Add it (with a baseline) when convenient.
+- At 320px with double-size text the app pages and About scroll sideways by 64px
+  (the decorative blurred circle, and About's two Counterweight cards). Was there
+  before this branch.
+- The `astro-dev` preview tool serves the main folder, not a worktree. Check
+  worktree builds by serving their `dist`.
 - On 2026-12-02 the checks also flagged SnapLedger 1.5.3 (new icon address, looks the
   same), Family Lists 1.6.8 (description and pictures changed again) and Junkyard
   Titans 2.2.3 (description). Left for the Monday sync; look at any new pictures

@@ -27,18 +27,6 @@
     ],
     "icon": "Purple211/v4/54/3f/c8/543fc8c6-61b7-fb89-af7b-3d43521e9421/AppIcon-0-0-1x_U007ephone-0-1-85-220.png"
   },
-  "clock-in-everyday": {
-    "pictures": [
-      "PurpleSource211/v4/b5/8d/de/b58dde63-b830-0561-8511-87394b50ab48/01_cover.png",
-      "PurpleSource211/v4/77/f7/6f/77f76fba-2e05-9cac-42ae-436376adce5b/02_dash.png",
-      "PurpleSource221/v4/7c/ee/8b/7cee8b37-eaa1-8b4b-60c7-0ca77b9fb855/03_workout_list.png",
-      "PurpleSource221/v4/3f/03/b3/3f03b399-9784-5c86-864d-4ea55046d9cf/04_gym_list.png",
-      "PurpleSource211/v4/22/c1/0a/22c10a9a-8262-c849-3f6f-6214640d38cf/05_progress.png",
-      "PurpleSource221/v4/6e/c0/de/6ec0de17-c9ed-bdd4-583c-7a1027e7d09a/06_progress_micro.png",
-      "PurpleSource221/v4/ba/c8/f0/bac8f0e6-0945-1fc7-aa10-df197eeff403/07_supb.png"
-    ],
-    "icon": "Purple221/v4/cc/02/f9/cc02f95c-7493-12ab-3ffc-b9af0b360850/AppIcon-0-0-1x_U007epad-0-1-85-220.png"
-  },
   "snapledger": {
     "pictures": [
       "PurpleSource211/v4/5e/28/e8/5e28e80c-45b5-a099-77a8-081653125d04/01_everything.png",
@@ -134,12 +122,23 @@
   },
   "knock": {
     "pictures": [
-      "PurpleSource211/v4/a9/d8/17/a9d817f4-fafd-dc76-fb89-df93bbec3b05/1-list.png",
-      "PurpleSource211/v4/b7/e6/9b/b7e69b96-01da-9392-088d-d72210d0e9d7/2-code.png",
-      "PurpleSource221/v4/76/32/e2/7632e2b9-b3ec-76bc-7154-d35a6d08305e/3-change.png",
-      "PurpleSource221/v4/ee/8a/4f/ee8a4f26-ef2d-813b-975a-2f36923e474a/4-widget.png",
-      "PurpleSource211/v4/59/cb/79/59cb796d-e5c6-1bf6-440e-89f3fd131835/5-icons.png"
+      "PurpleSource211/v4/5c/d6/d4/5cd6d44d-d765-48b8-239d-228bdff479e8/1-watch-and-phone.png",
+      "PurpleSource221/v4/2d/83/9a/2d839a2f-31f4-cea8-a5af-9c6a682e7154/2-away-and-arrived.png",
+      "PurpleSource221/v4/9c/8b/6f/9c8b6f3c-1a0b-64cb-212c-5c18034c56bb/3-list.png",
+      "PurpleSource221/v4/bd/0c/4c/bd0c4c35-c019-b068-bc8a-dc9f290417bb/4-code.png",
+      "PurpleSource221/v4/5a/f9/fb/5af9fb0a-f0cc-5a2f-87c8-4e55e17ee964/5-change.png",
+      "PurpleSource211/v4/f0/a9/ca/f0a9cac7-d158-7a5c-bc08-a24d97749215/6-widget.png",
+      "PurpleSource211/v4/a2/44/9d/a2449dd4-84c5-6f16-ef21-cb27cbfc49d6/7-icons.png"
     ],
-    "icon": "Purple211/v4/58/d4/c3/58d4c31a-2fbb-841e-fe69-741ea88d54bd/AppIcon-0-0-1x_U007ephone-0-1-85-220.png"
+    "icon": "Purple221/v4/c5/13/f6/c513f684-0121-c9eb-11ed-19d2c7dfb231/AppIcon-0-0-1x_U007ephone-0-1-85-220.png"
+  },
+  "oh-good-a-quiz": {
+    "pictures": [
+      "PurpleSource221/v4/73/e4/82/73e4824a-90f5-b026-7d91-b0bf155e6df2/iphone-1-home.png",
+      "PurpleSource211/v4/6b/4f/19/6b4f1962-5c8e-9a33-0d54-d58de07ad050/iphone-2-question.png",
+      "PurpleSource221/v4/e7/c4/14/e7c41467-5c54-cd3d-03b5-ef0d41de95e0/iphone-3-answer.png",
+      "PurpleSource221/v4/25/b2/e0/25b2e043-eb2a-0daf-2efb-0df655135aab/iphone-4-final-exam.png"
+    ],
+    "icon": "Purple211/v4/f9/f1/df/f9f1df76-2794-1a69-b2cb-26dcd6d13e1c/AppIcon-0-0-1x_U007epad-0-1-85-220.png"
   }
 }

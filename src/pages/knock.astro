@@ -20,7 +20,11 @@ const faqs = [
     },
     {
         q: 'Where are my codes kept?',
-        a: "On your iPhone and your Apple Watch, and nowhere else. The iPhone stores them in the Keychain, marked for that one device, so they don't go to iCloud. The flip side is that a new iPhone starts empty. The app sits behind Face ID or your passcode and hides your codes in the app switcher."
+        a: "On your iPhone and your Apple Watch, locked in the Keychain. The app sits behind Face ID or your passcode and hides your codes in the app switcher. An encrypted backup also goes to your own iCloud Keychain."
+    },
+    {
+        q: 'What happens if I get a new iPhone?',
+        a: "Sign in to the same iCloud account and Knock offers to bring your codes and places back. The backup is end-to-end encrypted, so neither Apple nor we can read it. It needs Passwords and Keychain turned on in your iCloud settings. You can switch the backup off in Knock, and that deletes the iCloud copy."
     },
     {
         q: 'What does it do with my location?',
@@ -28,7 +32,7 @@ const faqs = [
     },
     {
         q: 'Does it connect to the internet?',
-        a: "Only to ask the App Store whether a newer version is out. That check sends nothing about you or your codes. There's no analytics and no crash reporting."
+        a: "Knock asks the App Store whether a newer version is out, and that sends nothing about you or your codes. The backup travels through Apple's iCloud Keychain, not a server of ours. There's no analytics and no crash reporting."
     },
     {
         q: 'Do I need an Apple Watch?',
@@ -80,7 +84,7 @@ const pageStructuredData = {
 
 <Layout
     title="Knock - Code Keeper | Door Codes on Your iPhone and Apple Watch"
-    description="Knock keeps your door, gate and lockbox codes and shows the right one on your Apple Watch when you arrive. Free, no account, no ads. Codes stay on your devices."
+    description="Knock keeps your door, gate and lockbox codes and shows the right one on your Apple Watch when you arrive. Free, no account, no ads."
     ogImage={APP_ICON}
     twitterCard="summary_large_image"
     smartAppId="6841531644"
@@ -131,7 +135,7 @@ const pageStructuredData = {
         <span class="px-3 py-1 bg-amber-500/20 text-amber-800 rounded-full text-sm">No ads</span>
         <span class="px-3 py-1 bg-amber-500/20 text-amber-800 rounded-full text-sm">No account</span>
         <span class="px-3 py-1 bg-amber-500/20 text-amber-800 rounded-full text-sm">No tracking</span>
-        <span class="px-3 py-1 bg-amber-500/20 text-amber-800 rounded-full text-sm">Codes stay on your devices</span>
+        <span class="px-3 py-1 bg-amber-500/20 text-amber-800 rounded-full text-sm">Encrypted iCloud backup</span>
     </section>
 
     <!-- What it does -->
@@ -141,7 +145,7 @@ const pageStructuredData = {
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-amber-700">Codes where you are</h3>
-                <p class="text-body">Give a card a place: the office, the gym, your mom&apos;s building. When you arrive, the Codes Here widget on your lock screen or home screen switches to that place&apos;s codes, and your Apple Watch puts them at the top. Walk off and it switches again. Want a buzz on your wrist when you get there? That&apos;s one switch in Settings, and it&apos;s off until you turn it on.</p>
+                <p class="text-body">Give a card a place: the office, the gym, your mom&apos;s building. When you arrive, the Codes Here widget on your lock screen or home screen switches to that place&apos;s codes, and your Apple Watch puts them at the top. Walk off and it switches again. One code can belong to as many places as you like, so a gym chain with the same code everywhere only needs one card. Want a buzz on your wrist when you get there? That&apos;s one switch in Settings, and it&apos;s off until you turn it on.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-amber-700">On your wrist</h3>
@@ -161,7 +165,7 @@ const pageStructuredData = {
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-amber-700">Locked, and kept to itself</h3>
-                <p class="text-body">The iPhone app opens with Face ID or your passcode and covers your codes in the app switcher. They&apos;re stored in the Keychain on your devices. There&apos;s no account, no cloud copy, no ads and no tracking.</p>
+                <p class="text-body">The iPhone app opens with Face ID or your passcode and covers your codes in the app switcher. They&apos;re stored in the Keychain on your devices, with an encrypted backup in your own iCloud Keychain that you can switch off. There&apos;s no account, no ads and no tracking.</p>
             </div>
         </div>
     </section>

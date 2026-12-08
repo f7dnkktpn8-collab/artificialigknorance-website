@@ -90,7 +90,6 @@
 .home .media.full .poster{position:static;width:45%;flex:none}
 .home .media.full .poster.b{margin-top:30px}
 .home .tint-health{background:linear-gradient(160deg,#dff5ea,#c4ead8)}
-.home .tint-clock{background:linear-gradient(160deg,#fdebd5,#f9d4ad)}
 .home .tint-ridge{background:linear-gradient(160deg,#e0eefb,#c1ddf5)}
 .home .tint-snap{background:linear-gradient(160deg,#e5f3e8,#cbe6d2)}
 .home .tint-gold{background:linear-gradient(160deg,#fcf0c9,#f5dc8a)}
@@ -100,15 +99,6 @@
 .home .tint-lists{background:linear-gradient(160deg,#e3f6f2,#bfe8df)}
 .home .tint-junk{background:linear-gradient(160deg,#ffe8bf,#ffc065)}
 .home .tint-knock{background:linear-gradient(160deg,#fdf0d8,#f6d9a6)}
-/* A seventh tile would sit alone in the last row, so Knock runs the full width: posters on the left, words on the right. Stacked (still full width) from 721px, and like the others below that. */
-@media (min-width:721px){.home .tile.wide{grid-column:1/-1}}
-@media (min-width:901px){
-.home .tile.wide{flex-direction:row;align-items:stretch}
-.home .tile.wide .media.full{width:46%;flex:none;align-items:center;padding:30px 5%}
-.home .tile.wide .tile-body{justify-content:center;padding:36px 44px;gap:18px}
-.home .tile.wide .id img{width:60px;height:60px}
-.home .tile.wide .tile-body p.desc{font-size:1.0625rem}
-}
 .home .tile-body{padding:26px 28px 28px;display:flex;flex-direction:column;gap:14px;flex:1}
 .home .id{display:flex;align-items:center;gap:14px}
 .home .id img{width:52px;height:52px;border-radius:12px;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.18)}
@@ -118,6 +108,13 @@
 .home .actions{display:flex;align-items:center;gap:18px;margin-top:auto;padding-top:6px}
 .home .actions .more{font-size:0.9375rem;font-weight:600;color:var(--accent);text-decoration:none}
 .home .actions .more:hover{text-decoration:underline;text-underline-offset:4px}
+/* The second app for the trade: a slim strip under the Escalator band, so it doesn't push the other apps down. */
+.home .companion{display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-top:22px;padding:22px 28px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg)}
+.home .companion>img{width:64px;height:64px;border-radius:14px;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.home .companion-text{flex:1 1 17rem;min-width:0}
+.home .companion h3{font-size:1.25rem;letter-spacing:-.025em;line-height:1.15;font-weight:680}
+.home .companion p{color:#47474c;font-size:1rem;line-height:1.5;margin-top:4px}
+.home .companion .actions{margin-top:0;padding-top:0}
 .home .watch .tile-body{padding:22px 24px 24px}
 .home .watch .id img{width:44px;height:44px;border-radius:10px}
 .home .watch .id h3{font-size:1.1rem}
