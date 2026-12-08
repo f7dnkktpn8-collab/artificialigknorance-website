@@ -83,14 +83,14 @@ coach, and `/clock-in-everyday/` redirects home) and Elevator Field Command
 (6758823711; unfinished and password-gated per its own store text, Mike was told
 and did not ask for it). Don't re-add either without him asking.
 
-Currently 12 apps. The count appears on the homepage proof strip ("12 apps,
-all free to download" and "11 of 12 apps need no account") and on the
-`/about/` page ("Twelve apps, all live on the App Store, across ten areas" and
-"All twelve apps are free to download. Eleven of them need no account").
-Update those whenever the catalog changes. Only Family Lists needs an account,
-so never write "no accounts" for the whole brand.
+Currently 12 apps. The count appears on the `/about/` page ("Twelve apps, all
+live on the App Store, across ten areas" and "All twelve apps are free to
+download. Eleven of them need no account"). Update it whenever the catalog
+changes. The homepage has no number boxes (Mike, 2026-12-07: "Remove all this";
+don't bring them back). Only Family Lists needs an account, so never write "no
+accounts" for the whole brand.
 
-Homepage layout (Daylight): hero + proof strip, then a dark featured band for
+Homepage layout (Daylight): hero, then a dark featured band for
 Escalator Field Command (always first, SEO priority) with Oh Good, A Quiz as a
 slim `.companion` strip under it (kept small so it doesn't push the others
 down), then "For everyday life" as a 2x3 grid: Family Lists, Junkyard Titans,
