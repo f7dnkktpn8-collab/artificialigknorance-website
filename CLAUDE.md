@@ -298,22 +298,21 @@ debug text or a typo.
 
 ## Current Session State
 
-Last updated: 2026-12-07: Oh Good, A Quiz page, the Knock page (updated for
-1.0.7), Clock-In's removal and the new app order are built and tested on branch
-`knock-page`, waiting for Mike's "ship it".
+Last updated: 2026-12-07: published the Oh Good, A Quiz and Knock pages, took
+Clock-In off the site and moved Family Lists and Junkyard Titans up.
 
-**Current focus:** getting that branch published. Work copy:
-`../artificialigknorance-website-knock` (branch `knock-page`). Not on `main` yet.
+**Current focus:** nothing in progress.
 
 **Last shipped:** the website is static, so "shipped" = pushed to `main` and
-Netlify auto-deploys. The last site changes are `15768f7` (Monday description
-sync) and `d591a63` (2026-12-02, Escalator and Family Lists pictures and four
-icons). Before that `bb7eecb` (2026-11-27): at 640px and narrower the `.fine`
-box is one heading row with a turning chevron that opens in 0.2s. The script at
-the foot of `index.astro` closes it, so without scripts it stays open. The
-wording is the privacy disclosure. The phone view hides the bold lead-in inside
-the paragraph because the heading repeats it, so change the title in both
-places. In `home.css` leave `.privacy` on `overflow:clip` and its `::before`
+Netlify auto-deploys. The last site change is `ff7f0ff` (with `39f8dd4`),
+pushed 2026-12-07 (Mike said "Ship it"). Verified live: new pages 200, old
+Clock-In address 301 to the homepage, 94 pictures load, privacy page dated
+December 7, 2026, developer link works. Earlier and still worth knowing, from
+`bb7eecb` (2026-11-27): at 640px and narrower the `.fine` box is one heading row
+with a turning chevron that opens in 0.2s. The script at the foot of
+`index.astro` closes it, so without scripts it stays open. The wording is the
+privacy disclosure. The phone view hides the bold lead-in inside the paragraph
+because the heading repeats it, so change the title in both places. In `home.css` leave `.privacy` on `overflow:clip` and its `::before`
 glow on `overflow-anchor:none`, or the page jumps when the box opens.
 
 **Earlier, still true (`91a9b3e`, 2026-11-22):** (1) the six "For everyday life" tiles use a
@@ -348,19 +347,9 @@ stay plain app screens inside drawn phone frames on purpose. Use
 could not publish alone because picture counts changed). Monday
 `weekly-appstore-website-sync` runs `npm ci` before its build as of 2026-11-18.
 
-**Uncommitted work queued for next ship:** all committed on branch `knock-page`,
-not merged or pushed:
-- New `/oh-good-a-quiz/` and `/knock/` pages, both added to menus, About, search
-  data and both Monday checks.
-- Clock-In Everyday removed (page, tile, menus, pictures); old address redirects.
-- Family Lists and Junkyard Titans first in "For everyday life".
-- Privacy page: Knock paragraph now covers the iCloud backup, new quiz paragraph,
-  dated December 7, 2026.
-- Fixed the dead App Store developer link (now `id1862060736`) on the homepage,
-  About page and search data.
+**Uncommitted work queued for next ship:** none.
 
 **Waiting on Mike / open decisions:**
-- **Ship the `knock-page` branch.** Preview pictures sent 2026-12-07.
 - **RidgePacker pictures.** The store now has 8 posters (was 6): three new ones
   ("The whole trip, to the gram", "Every gram counted", "Watch it add up") and
   "Know what you carry" dropped. The page grid and captions need an 8-picture
@@ -411,10 +400,10 @@ SnapLedger's App Store listing link switches when its 1.4.19 ships.)
   before this branch.
 - The `astro-dev` preview tool serves the main folder, not a worktree. Check
   worktree builds by serving their `dist`.
-- On 2026-12-02 the checks also flagged SnapLedger 1.5.3 (new icon address, looks the
-  same), Family Lists 1.6.8 (description and pictures changed again) and Junkyard
-  Titans 2.2.3 (description). Left for the Monday sync; look at any new pictures
-  before they go on the page.
+- Checks run 2026-12-07: RidgePacker (2.1.8) and Junkyard Titans (2.2.7) have new
+  descriptions for the Monday sync. Nine apps report a new icon address (not yet
+  compared; earlier ones looked identical). Family Lists' left-off cover poster
+  changed. RidgePacker's 8 posters are the open item above.
 - The "Smart App Banner default" is Escalator Field Command. If a different
   app becomes priority, change the default in `Layout.astro`.
 - Inner pages were re-skinned (colors and cards), not re-laid-out.
@@ -438,9 +427,10 @@ SnapLedger's App Store listing link switches when its 1.4.19 ships.)
 4. **Site-wide claims say "almost no accounts"** and name the exceptions
    (Family Lists needs an account; Junkyard Titans keeps game progress on a
    server). Privacy wording follows the real data flows (see Conventions).
-5. **Left hero phone is Family Lists groceries** (Mike picked option A,
-   2026-11-18), and store pictures with debug text, typos, a personal name or
-   a collage cover stay off the site.
+5. **Clock-In is off the site, and Family Lists and Junkyard Titans lead the
+   everyday apps** (Mike, 2026-12-07). Left hero phone stays Family Lists
+   groceries; store pictures with debug text, typos, a personal name or a collage
+   cover stay off the site.
 
 ## Session-end protocol
 
