@@ -299,13 +299,15 @@ debug text or a typo.
 ## Current Session State
 
 Last updated: 2026-12-07: published the Oh Good, A Quiz and Knock pages, took
-Clock-In off the site and moved Family Lists and Junkyard Titans up.
+Clock-In off the site, moved Family Lists and Junkyard Titans up and removed the
+homepage number boxes.
 
 **Current focus:** nothing in progress.
 
 **Last shipped:** the website is static, so "shipped" = pushed to `main` and
-Netlify auto-deploys. The last site change is `ff7f0ff` (with `39f8dd4`),
-pushed 2026-12-07 (Mike said "Ship it"). Verified live: new pages 200, old
+Netlify auto-deploys. The last site change is the removal of the four
+number boxes under the homepage hero, pushed 2026-12-07 (Mike said "Ship it").
+Before it the same day, `ff7f0ff` (with `39f8dd4`), verified live: new pages 200, old
 Clock-In address 301 to the homepage, 94 pictures load, privacy page dated
 December 7, 2026, developer link works. Earlier and still worth knowing, from
 `bb7eecb` (2026-11-27): at 640px and narrower the `.fine` box is one heading row
