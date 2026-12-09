@@ -166,7 +166,9 @@ Old anchors still exist: `#apps`, `#industry`, `#health`, `#financial`,
   to Anthropic (the app is off the site but still covered by the privacy policy).
   Knock keeps an encrypted backup of codes and places in the user's own iCloud
   Keychain (on by default since 1.0.7), so never write that its codes never leave
-  the device. Oh Good, A Quiz collects nothing; it only downloads questions from
+  the device. Since 1.1.5 (Mike, 2026-12-09) Knock also sends us one anonymous count a day
+  (random install id, version, how many codes/buildings/people are saved; no content, no IP), so
+  never write that Knock collects nothing or has no analytics (source: `~/Dev/Knock/usage-worker`). Oh Good, A Quiz collects nothing; it only downloads questions from
   counterweightdispatch.com and checks for updates (revisit when payments go in). HealthTrail also sends a hashed device ID, app ID and trial
   start date to a database to stop repeat free trials. So never write
   "100% on-device", "never leaves your phone" or "nothing leaves the device"

@@ -1,6 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
-const LAST_UPDATED = "December 7, 2026";
+const LAST_UPDATED = "December 9, 2026";
 const DEVELOPER = "Artificial Igknorance";
 const CONTACT_EMAIL = "info@artificialigknorance.com";
 ---
@@ -71,14 +71,18 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
           information Junkyard Titans (Section 5) and Family Lists (Section 6) keep on our server.
         </p>
         <p class="text-body leading-relaxed mt-3">
-          Knock, our app for door codes and PINs, collects nothing. Your codes are kept in the Keychain on
+          Knock, our app for door codes and PINs, collects no codes, names or places. Your codes are kept in the Keychain on
           your iPhone and passed to your Apple Watch over Apple's own phone-to-watch link. So that a new
           iPhone can get them back, Knock also keeps a backup of your codes and saved places in your own
           iCloud Keychain. It is end-to-end encrypted, so neither Apple nor we can read it. The backup is on
           to start with, works only if Passwords and Keychain is turned on in your iCloud settings, and can be
           switched off in Knock's Settings, which deletes the iCloud copy. Knock uses your location only on
           your devices, to work out which of your saved places is closest. Siri and iPhone search see a
-          card's name so they can find it, never the code itself. Nothing is sent to us.
+          card's name so they can find it, never the code itself. Once a day, when you open it, Knock
+          sends us an anonymous count so we know how many people use it: a random number made up on
+          your phone or watch (not linked to your Apple Account or iCloud), the app version, and how many
+          codes, buildings and people you have saved. Never the codes, names or places themselves. We
+          don't keep your IP address, and these counts are deleted after two years.
         </p>
         <p class="text-body leading-relaxed mt-3">
           Oh Good, A Quiz, our exam practice app for elevator apprentices, collects nothing. What you pick
