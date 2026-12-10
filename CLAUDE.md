@@ -303,16 +303,17 @@ debug text or a typo.
 
 ## Current Session State
 
-Last updated: 2026-12-07: published the Oh Good, A Quiz and Knock pages, took
-Clock-In off the site, moved Family Lists and Junkyard Titans up and removed the
-homepage number boxes.
+Last updated: 2026-12-10: published the privacy update for the anonymous daily
+counts in Oh Good, A Quiz and Knock (policy, quiz FAQ, homepage and About wording).
 
 **Current focus:** nothing in progress.
 
 **Last shipped:** the website is static, so "shipped" = pushed to `main` and
-Netlify auto-deploys. The last site change is the removal of the four
-number boxes under the homepage hero, pushed 2026-12-07 (Mike said "Ship it").
-Before it the same day, `ff7f0ff` (with `39f8dd4`), verified live: new pages 200, old
+Netlify auto-deploys. The last site change is `c8d54f9` (with `5dead3d`),
+pushed 2026-12-10 (Mike said "ship it", asked for by Mission Control for the quiz
+1.0.7 check-in): privacy policy, quiz page FAQ, homepage and About now name the
+anonymous daily count; verified live. Before it, 2026-12-07: the four number
+boxes under the homepage hero were removed, and `ff7f0ff` (with `39f8dd4`), verified live: new pages 200, old
 Clock-In address 301 to the homepage, 94 pictures load, privacy page dated
 December 7, 2026, developer link works. Earlier and still worth knowing, from
 `bb7eecb` (2026-11-27): at 640px and narrower the `.fine` box is one heading row
