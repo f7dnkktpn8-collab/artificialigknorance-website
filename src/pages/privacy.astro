@@ -31,11 +31,12 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
           All apps published by {DEVELOPER} are built with a privacy-first philosophy. Most of them do not
           collect, store, or share your personal data. The information you enter into those apps (including
           your portfolio holdings, price alerts, health records, and settings) is stored exclusively on your
-          device and never transmitted to our servers, with four exceptions: apps with an AI coaching or
+          device and never transmitted to our servers, with five exceptions: apps with an AI coaching or
           optional AI scanning feature send the relevant context, photo or file to a third-party AI provider
           solely to generate your response (Section 4), apps with a free trial send a scrambled code so a
           trial cannot be restarted again and again (Section 3), our game Junkyard Titans keeps some game
-          data on our server so its online features work (Section 5), and our app Family Lists keeps your
+          data on our server so its online features work (Section 5), our apps Knock and Oh Good, A Quiz send us
+          an anonymous count once a day so we know how many people use them (Section 2), and our app Family Lists keeps your
           account and your shared lists on our server so they can reach your family (Section 6).
         </p>
       </section>
@@ -56,6 +57,7 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
           <li>For apps with an AI coaching feature, the context needed to generate your personalized plan (see Section 4).</li>
           <li>For apps with optional AI scanning, the photo or file you choose to scan (see Section 4).</li>
           <li>For apps with a free trial, a scrambled code that stops a trial being restarted (see Section 3).</li>
+          <li>For Knock and Oh Good, A Quiz, an anonymous count once a day of how much the app is used (see Section 2).</li>
           <li>For Family Lists, the email address you sign in with, your name and profile photo, and the lists, notes and photos you and your family keep (see Section 6).</li>
           <li>For Junkyard Titans, a random game ID, game progress, whether you're online, a notification address if you allow notifications and, if you join the nearby Leaders board, your approximate location (see Section 5).</li>
         </ul>
@@ -85,10 +87,17 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
           don't keep your IP address, and these counts are deleted after two years.
         </p>
         <p class="text-body leading-relaxed mt-3">
-          Oh Good, A Quiz, our exam practice app for elevator apprentices, collects nothing. What you pick
-          and how you do stays on your device. It goes online to download new and corrected questions from
-          counterweightdispatch.com and to check whether a newer version is out. Neither request carries your
-          answers or anything that says who you are.
+          Oh Good, A Quiz, our exam practice app for elevator apprentices, keeps what you pick and how you
+          do on your device. It goes online to download new and corrected questions from
+          counterweightdispatch.com and to check whether a newer version is out. Once a day it also sends
+          an anonymous check-in to our own server, which runs on Cloudflare: a random ID made up on your
+          phone (not based on anything about you or your phone), the app version and build number, whether
+          it's running on an Apple device or an Android one, whether it's a test copy rather than the public
+          release, and counts such as how many practice sessions you started, how many questions you
+          answered, how many final exams you started and how many times you opened the flashcards or your
+          list of missed questions. It never sends which questions or answers, your scores, your name or
+          anything you type, and it isn't used for advertising or tracking. We don't store IP addresses or
+          locations, and check-ins are deleted after two years.
         </p>
       </section>
 
@@ -241,7 +250,7 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
           <li><strong class="text-ink">RevenueCat</strong>: for subscription management where applicable. See Section 3 above.</li>
           <li><strong class="text-ink">Anthropic (Claude)</strong>: for AI coaching features where applicable. See Section 4 above.</li>
           <li><strong class="text-ink">OpenAI</strong>: for optional AI scanning where applicable. See Section 4 above.</li>
-          <li><strong class="text-ink">Cloudflare</strong>: runs the secure relay that passes AI requests along, the free-trial check and the Junkyard Titans game server. See Sections 3, 4 and 5 above.</li>
+          <li><strong class="text-ink">Cloudflare</strong>: runs the secure relay that passes AI requests along, the free-trial check, the Junkyard Titans game server and the anonymous daily counts for Knock and Oh Good, A Quiz. See Sections 2, 3, 4 and 5 above.</li>
           <li><strong class="text-ink">Sentry</strong>: for crash reports in Junkyard Titans and Family Lists. See Sections 5 and 6 above.</li>
           <li><strong class="text-ink">Supabase</strong>: the database and sign-in service behind Family Lists. See Section 6 above.</li>
           <li><strong class="text-ink">Google (Gmail)</strong>: sends the one-time sign-in codes for Family Lists. See Section 6 above.</li>
@@ -261,7 +270,7 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
       <section>
         <h2 class="text-xl font-bold text-ink mb-3">9. Data Security</h2>
         <p class="text-body leading-relaxed">
-          Because user data is stored locally on your device (apart from the game data in Section 5 and the Family Lists data in Section 6), it is protected by your device's
+          Because user data is stored locally on your device (apart from the game data in Section 5, the Family Lists data in Section 6 and the anonymous counts in Section 2), it is protected by your device's
           built-in security features, including device encryption and Face ID/Touch ID where applicable.
           We recommend keeping your device's operating system up to date to benefit from the latest
           security improvements.
@@ -287,7 +296,9 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
           data at any time by uninstalling the app from your device. Data sent to an AI feature
           (Section 4) is not retained by us after your request is answered, so there is nothing to delete
           there. The scrambled free-trial code (Section 3) is not linked to you, but if you would like it
-          removed, contact us and we will delete it.
+          removed, contact us and we will delete it. The anonymous counts from Knock and Oh Good, A Quiz
+          (Section 2) are not linked to your name, email or device, so we can't tell which ones are yours.
+          They are deleted after two years.
         </p>
 
         <h3 class="text-lg font-semibold text-ink mt-6 mb-2">If you are in Brazil (LGPD)</h3>

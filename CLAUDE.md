@@ -168,8 +168,11 @@ Old anchors still exist: `#apps`, `#industry`, `#health`, `#financial`,
   Keychain (on by default since 1.0.7), so never write that its codes never leave
   the device. Since 1.1.5 (Mike, 2026-12-09) Knock also sends us one anonymous count a day
   (random install id, version, how many codes/buildings/people are saved; no content, no IP), so
-  never write that Knock collects nothing or has no analytics (source: `~/Dev/Knock/usage-worker`). Oh Good, A Quiz collects nothing; it only downloads questions from
-  counterweightdispatch.com and checks for updates (revisit when payments go in). HealthTrail also sends a hashed device ID, app ID and trial
+  never write that Knock collects nothing or has no analytics (source: `~/Dev/Knock/usage-worker`). Knock and Oh Good, A Quiz each send our own Cloudflare Worker an anonymous
+  once-a-day count (random ID, version, totals; no IP kept; deleted after two years;
+  checked against `usage-worker/` in the quiz repo 2026-12-09) and the quiz also
+  downloads questions from counterweightdispatch.com and checks for updates.
+  Never write "collects nothing" for either (revisit when payments go in). HealthTrail also sends a hashed device ID, app ID and trial
   start date to a database to stop repeat free trials. So never write
   "100% on-device", "never leaves your phone" or "nothing leaves the device"
   for those apps. Say records are stored on the device, and name the scan.
