@@ -172,7 +172,13 @@ Old anchors still exist: `#apps`, `#industry`, `#health`, `#financial`,
   once-a-day count (random ID, version, totals; no IP kept; deleted after two years;
   checked against `usage-worker/` in the quiz repo 2026-12-09) and the quiz also
   downloads questions from counterweightdispatch.com and checks for updates.
-  Never write "collects nothing" for either (revisit when payments go in).
+  Never write "collects nothing" for either (revisit when payments go in). The
+  quiz also has an optional newsletter box (email goes to
+  counterweightdispatch.com, confirmed by email, sent with Resend, list kept in
+  Ghost; checked against the Counterweight `site/worker.js` 2026-12-14), so
+  never write that the quiz has no sign-up or sends nothing you type. The quiz is
+  also on Google Play (live 2026-12-14, `com.artificialigknorance.apprenticeprep`):
+  link it wherever the App Store link is.
   **Never name CEIEP or NEIEP on this site's quiz pages, pictures or search data**
   (Mike, 2026-12-08: their lawyer asked; see the quiz and Counterweight notes).
   Say "the national Canadian elevator curriculum" and "the union's eight

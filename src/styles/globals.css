@@ -129,3 +129,6 @@ summary > span {
     min-width: 0;
     overflow-wrap: anywhere;
 }
+
+/* Store badges keep their shape when big text squeezes them. */
+img[src*="-badge."] { object-fit: contain; }

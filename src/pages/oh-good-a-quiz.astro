@@ -3,6 +3,7 @@ import Layout from '../layouts/Layout.astro';
 
 const SITE_URL = 'https://artificialigknorance.com';
 const APP_STORE_URL = 'https://apps.apple.com/us/app/oh-good-a-quiz/id6837857538';
+const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.artificialigknorance.apprenticeprep';
 const WEB_QUIZ_URL = 'https://counterweightdispatch.com/exam-prep/';
 const APP_ICON = '/images/oh-good-a-quiz-icon.webp';
 
@@ -45,7 +46,7 @@ const faqs = [
     },
     {
         q: 'Will it run on my phone?',
-        a: 'iPhone and iPad with iOS 16.4 or later. There is no Android app yet, but the same questions work in a web browser.'
+        a: 'iPhone and iPad need iOS 16.4 or later. On Android, get it from Google Play. The same questions also work in a web browser.'
     }
 ];
 
@@ -119,6 +120,7 @@ const pageStructuredData = {
                 </p>
                 <div class="flex flex-wrap gap-3 justify-center md:justify-start">
                     <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" class="inline-block transition-transform duration-200 hover:scale-105" aria-label="Download Oh Good, A Quiz on the App Store"><img src="/images/appstore-badge.svg" alt="Download on the App Store" class="h-14 w-auto" loading="lazy" /></a>
+                    <a href={PLAY_URL} target="_blank" rel="noopener noreferrer" class="inline-block transition-transform duration-200 hover:scale-105" aria-label="Get it on Google Play"><img src="/images/google-play-badge.png" alt="Get it on Google Play" width="188" height="56" class="h-14 w-auto" loading="lazy" /></a>
                 </div>
             </div>
         </div>
@@ -126,7 +128,7 @@ const pageStructuredData = {
 
     <!-- Quick badges -->
     <section class="flex flex-wrap gap-2 justify-center md:justify-start mb-12">
-        <span class="px-3 py-1 bg-yellow-400/25 text-yellow-900 rounded-full text-sm">iPhone &amp; iPad</span>
+        <span class="px-3 py-1 bg-yellow-400/25 text-yellow-900 rounded-full text-sm">iPhone, iPad &amp; Android</span>
         <span class="px-3 py-1 bg-yellow-400/25 text-yellow-900 rounded-full text-sm">Free right now</span>
         <span class="px-3 py-1 bg-yellow-400/25 text-yellow-900 rounded-full text-sm">No ads</span>
         <span class="px-3 py-1 bg-yellow-400/25 text-yellow-900 rounded-full text-sm">No account</span>
@@ -210,11 +212,12 @@ const pageStructuredData = {
     <!-- Final CTA -->
     <section class="text-center mb-16 bg-gradient-to-br from-yellow-400/20 to-amber-500/15 rounded-3xl p-8 md:p-12 border border-yellow-500/25">
         <h2 class="text-3xl sm:text-4xl font-bold mb-4">Get Oh Good, A Quiz</h2>
-        <p class="text-body text-lg mb-8 max-w-2xl mx-auto">Free right now, on iPhone and iPad.</p>
+        <p class="text-body text-lg mb-8 max-w-2xl mx-auto">Free right now, on iPhone, iPad and Android.</p>
         <div class="flex flex-wrap gap-3 justify-center">
             <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" class="inline-block transition-transform duration-200 hover:scale-105" aria-label="Download Oh Good, A Quiz on the App Store"><img src="/images/appstore-badge.svg" alt="Download on the App Store" class="h-14 w-auto" loading="lazy" /></a>
+            <a href={PLAY_URL} target="_blank" rel="noopener noreferrer" class="inline-block transition-transform duration-200 hover:scale-105" aria-label="Get it on Google Play"><img src="/images/google-play-badge.png" alt="Get it on Google Play" width="188" height="56" class="h-14 w-auto" loading="lazy" /></a>
         </div>
-        <p class="mt-6 text-sm text-muted">On Android? The same questions work in a browser on <a href={WEB_QUIZ_URL} target="_blank" rel="noopener noreferrer" class="text-[#1F3A5F] underline">Counterweight Dispatch</a>.</p>
+        <p class="mt-6 text-sm text-muted">Rather use a computer? The same questions work in a browser on <a href={WEB_QUIZ_URL} target="_blank" rel="noopener noreferrer" class="text-[#1F3A5F] underline">Counterweight Dispatch</a>.</p>
         <p class="mt-2 text-sm text-muted">Already on the tools? See <a href="/escalator-field-command/" class="text-[#1F3A5F] underline">Escalator Field Command</a>, the app for escalator mechanics.</p>
     </section>
 </Layout>
