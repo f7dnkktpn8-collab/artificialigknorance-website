@@ -172,7 +172,11 @@ Old anchors still exist: `#apps`, `#industry`, `#health`, `#financial`,
   once-a-day count (random ID, version, totals; no IP kept; deleted after two years;
   checked against `usage-worker/` in the quiz repo 2026-12-09) and the quiz also
   downloads questions from counterweightdispatch.com and checks for updates.
-  Never write "collects nothing" for either (revisit when payments go in). HealthTrail also sends a hashed device ID, app ID and trial
+  Never write "collects nothing" for either (revisit when payments go in).
+  **Never name CEIEP or NEIEP on this site's quiz pages, pictures or search data**
+  (Mike, 2026-12-08: their lawyer asked; see the quiz and Counterweight notes).
+  Say "the national Canadian elevator curriculum" and "the union's eight
+  semesters". HealthTrail also sends a hashed device ID, app ID and trial
   start date to a database to stop repeat free trials. So never write
   "100% on-device", "never leaves your phone" or "nothing leaves the device"
   for those apps. Say records are stored on the device, and name the scan.
