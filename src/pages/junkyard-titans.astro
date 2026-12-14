@@ -9,7 +9,7 @@ const APP_ICON = '/images/junkyard-titans-icon.webp';
 const faqs = [
     {
         q: 'What is Junkyard Titans?',
-        a: 'A free block puzzle where every line you crush pays out in robot parts, and the robots you build fight. You drag scrap onto an 8 by 8 grid, crack open crates, boot up robots, then take them into the Arena. It runs on iPhone, iPad and Android.'
+        a: 'A free block puzzle where every line you crush pays out in robot parts, and the robots you build fight. You drag scrap onto an 8 by 8 grid, crack open crates, boot up robots, then take them down the Road. It runs on iPhone, iPad and Android.'
     },
     {
         q: 'Is it free? Are there ads?',
@@ -46,7 +46,7 @@ const shots = [
     { file: 'trading', title: 'Friends and trades', text: 'Accept an offer, counter it, or say no thanks.', alt: 'Junkyard Titans poster titled Trade with friends, showing a trade offer from another player with Accept, Counter and No thanks buttons, and an invite box for new players' },
     { file: 'binder', title: 'The Binder', text: 'Every part is a card. Doubles stack, and you can search.', alt: 'Junkyard Titans poster titled Collect every card, showing the Binder: a grid of robot part trading cards with a search box and filters' },
     { file: 'crates', title: 'Crack a crate', text: 'Three parts fall out. The bright yellow Prototype is the one you want.', alt: 'Junkyard Titans poster titled Find prototypes, showing an opened crate with three parts and a yellow Prototype power core found, with a Next Crate button' },
-    { file: 'arena', title: 'The Arena', text: 'Pick ATTACK, GUARD or a special move every round.', alt: 'Junkyard Titans poster titled Beat Preston, showing a fight between two pixel-art robots with health bars, round 1, and ATTACK and GUARD buttons' },
+    { file: 'arena', title: 'The fights', text: 'Pick ATTACK, GUARD or a special move every round.', alt: 'Junkyard Titans poster titled Beat Preston, showing a fight between two pixel-art robots with health bars, round 1, and ATTACK and GUARD buttons' },
     { file: 'robots', title: 'Scavenging', text: 'Send robots out for scrap and they come home with resources.', alt: 'Junkyard Titans poster titled Go scavenging, showing the Robots tab with a goal list and two robots out scavenging' },
     { file: 'market', title: 'The Scrap 500', text: 'Buy low, sell high.', alt: 'Junkyard Titans poster titled Play the Scrap 500, showing a Scrap 500 price chart and a list of resources such as scrap steel, springs, rubber and oil, each with a sell button' },
     { file: 'warehouse', title: 'The warehouse', text: 'Furniture on display gives you a small perk.', alt: 'Junkyard Titans poster titled Fill your warehouse, showing a pixel-art room with a jukebox, arcade machines and robots on display, and a list of machines that each give a small perk' },
@@ -77,7 +77,7 @@ const pageStructuredData = {
 
 <Layout
     title="Junkyard Titans | Block Puzzle and Robot Battle Game"
-    description="Junkyard Titans is a free block puzzle where crushed lines pay out robot parts. Build robots, trade with friends, fight in the Arena. No ads. iPhone, iPad and Android."
+    description="Junkyard Titans is a free block puzzle where crushed lines pay out robot parts. Build robots, trade with friends, fight down the Road. No ads. iPhone, iPad and Android."
     ogImage={APP_ICON}
     twitterCard="summary_large_image"
     smartAppId="6826464717"
@@ -108,10 +108,10 @@ const pageStructuredData = {
                 <h1 class="text-4xl sm:text-5xl font-bold mb-3 text-ink">
                     Junkyard Titans
                 </h1>
-                <p class="text-xl sm:text-2xl text-amber-700 font-medium mb-4">Crush lines. Build robots. Take them to the Arena.</p>
+                <p class="text-xl sm:text-2xl text-amber-700 font-medium mb-4">Crush lines. Build robots. Take them down the Road.</p>
                 <p class="text-body max-w-2xl mb-6 text-lg">
                     A block puzzle where every line you crush pays out in robot parts, and the robots you build fight.
-                    Drag scrap onto the grid, crack open crates, boot up your robots, then send them up 20 rungs of
+                    Drag scrap onto the grid, crack open crates, boot up your robots, then send them down a road full of
                     a rich kid's crew. Free, no ads, on iPhone, iPad and Android.
                 </p>
                 <div class="flex flex-wrap gap-3 justify-center md:justify-start">
@@ -150,8 +150,8 @@ const pageStructuredData = {
                 <p class="text-body">Fill all six slots on a blueprint page and the robot boots up. There are nine to build in the first junkyard, from Scrapjaw (half of a 1987 pickup truck) to HankBot, a golden retriever who fetches bolts. Melt spares into bolts, upgrade the parts you love, or combine three into a rarer one.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
-                <h3 class="text-xl font-bold mb-2 text-amber-700">Fight in the Arena</h3>
-                <p class="text-body">Climb 20 rungs of Preston Shine's crew. He's the rich kid on the hill who dumps last week's bot in your junkyard, and he has opinions about yours. Each round you pick ATTACK, GUARD or a special move, and Jumper Cables get a resting robot back in the fight. Boot all nine robots and they combine into a Junkyard Titan. Beat his solid gold GOLDEN BOY and the next junkyard opens.</p>
+                <h3 class="text-xl font-bold mb-2 text-amber-700">Fight down the Road</h3>
+                <p class="text-body">The Road is a map of Preston Shine's crew, with side roads, garages, mystery stops and one-on-one side fights when the main road gets tough. He's the rich kid on the hill who dumps last week's bot in your junkyard, and he has opinions about yours. Each round you pick ATTACK, GUARD or a special move, and Jumper Cables get a resting robot back in the fight. Boot all nine robots and they combine into a Junkyard Titan. Beat his solid gold GOLDEN BOY and the next junkyard opens.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-amber-700">Friends and trading</h3>
