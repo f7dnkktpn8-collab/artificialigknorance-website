@@ -1,6 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
-const LAST_UPDATED = "December 10, 2026";
+const LAST_UPDATED = "December 19, 2026";
 const DEVELOPER = "Artificial Igknorance";
 const CONTACT_EMAIL = "info@artificialigknorance.com";
 ---
@@ -144,18 +144,34 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
           Some of our apps let you scan something to fill in details for you: HealthTrail Medical (a photo of
           a pill bottle, insurance card, document or label) and SnapLedger (a photo of a bill, or a file you
           import). Scanning only happens when you choose it. When you do, the photo or file is sent from your
-          device to our Cloudflare Worker, which forwards it to OpenAI's API to read the text. The details it
-          finds come back to your device and are saved there.
+          device to our Cloudflare Worker, which forwards it to an AI provider to read the text: OpenAI's API
+          for HealthTrail Medical, and Anthropic's Claude API for SnapLedger. The details it finds come back
+          to your device and are saved there.
         </p>
         <p class="text-body leading-relaxed mt-3">
           Our Worker does not store the photo, the file or the result, and none of it is tied to an account or
           your name. To limit abuse, the Worker counts requests from each network (IP) address, and that count
-          expires after 24 hours. OpenAI says it does not use data sent through its API to train its models,
-          and that it may keep API requests for up to 30 days to check for abuse. See
+          expires after 24 hours.
+        </p>
+        <p class="text-body leading-relaxed mt-3">
+          <strong class="text-ink">HealthTrail Medical.</strong> OpenAI says it does not use data sent through
+          its API to train its models, and that it may keep API requests for up to 30 days to check for abuse. See
           <a href="https://developers.openai.com/api/docs/guides/your-data" target="_blank" rel="noopener noreferrer"
             class="text-accent hover:text-accent-deep underline">OpenAI's API data controls</a> and
           <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener noreferrer"
             class="text-accent hover:text-accent-deep underline">OpenAI's Privacy Policy</a>.
+        </p>
+        <p class="text-body leading-relaxed mt-3">
+          <strong class="text-ink">SnapLedger.</strong> Anthropic says that by default it does not use data sent
+          through its API to train its models, and that it deletes API requests within 30 days. It can keep them
+          longer where the law requires it or to enforce its usage rules, including up to 2 years for anything
+          its safety systems flag. See
+          <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" target="_blank" rel="noopener noreferrer"
+            class="text-accent hover:text-accent-deep underline">how long Anthropic keeps API data</a> and
+          <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener noreferrer"
+            class="text-accent hover:text-accent-deep underline">Anthropic's Privacy Policy</a>.
+        </p>
+        <p class="text-body leading-relaxed mt-3">
           Scanning is never automatic, and every record it creates can be entered by hand instead.
         </p>
       </section>
@@ -248,8 +264,8 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
           <li><strong class="text-ink">Gold-API.com</strong>: for live precious metal spot price data. Requests are made with an API key; no personal data is transmitted.</li>
           <li><strong class="text-ink">Yahoo Finance (public API)</strong>: for historical price and financial data. Standard HTTP requests are made; no personal data is transmitted.</li>
           <li><strong class="text-ink">RevenueCat</strong>: for subscription management where applicable. See Section 3 above.</li>
-          <li><strong class="text-ink">Anthropic (Claude)</strong>: for AI coaching features where applicable. See Section 4 above.</li>
-          <li><strong class="text-ink">OpenAI</strong>: for optional AI scanning where applicable. See Section 4 above.</li>
+          <li><strong class="text-ink">Anthropic (Claude)</strong>: for AI coaching features and SnapLedger's optional AI scanning. See Section 4 above.</li>
+          <li><strong class="text-ink">OpenAI</strong>: for HealthTrail Medical's optional AI scanning. See Section 4 above.</li>
           <li><strong class="text-ink">Cloudflare</strong>: runs the secure relay that passes AI requests along, the free-trial check, the Junkyard Titans game server and the anonymous daily counts for Knock and Oh Good, A Quiz. See Sections 2, 3, 4 and 5 above.</li>
           <li><strong class="text-ink">Sentry</strong>: for crash reports in Junkyard Titans and Family Lists. See Sections 5 and 6 above.</li>
           <li><strong class="text-ink">Supabase</strong>: the database and sign-in service behind Family Lists. See Section 6 above.</li>
@@ -318,8 +334,9 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
         </p>
         <p class="text-body leading-relaxed mt-3">
           <strong class="text-ink">Where it goes.</strong> A scanned photo is sent to our Cloudflare Worker and on
-          to OpenAI, which reads the text (Section 4). Both run outside Brazil, so scanning means your photo is
-          transferred internationally. We do not keep the photo or the result. How long OpenAI keeps requests is
+          to the AI company that reads the text: OpenAI for HealthTrail Medical, Anthropic for SnapLedger
+          (Section 4). All of them run outside Brazil, so scanning means your photo is transferred
+          internationally. We do not keep the photo or the result. How long each company keeps requests is
           described in Section 4.
         </p>
         <p class="text-body leading-relaxed mt-3">
