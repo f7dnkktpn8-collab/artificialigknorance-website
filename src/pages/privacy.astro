@@ -1,6 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
-const LAST_UPDATED = "December 19, 2026";
+const LAST_UPDATED = "December 20, 2026";
 const DEVELOPER = "Artificial Igknorance";
 const CONTACT_EMAIL = "info@artificialigknorance.com";
 ---
@@ -46,7 +46,8 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
         <p class="text-body leading-relaxed">
           Most of our apps do not collect any personally identifiable information and do not require you to
           create an account or provide any personal details. Family Lists is the exception: it needs an
-          account (Section 6).
+          account (Section 6). Subscribing or signing in on one of our websites is separate, and uses your
+          email address (Section 3).
         </p>
         <p class="text-body leading-relaxed mt-3">
           The only data processed by our apps is:
@@ -102,17 +103,38 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
       </section>
 
       <section>
-        <h2 class="text-xl font-bold text-ink mb-3">3. In-App Purchases, Subscriptions and Free Trials</h2>
+        <h2 class="text-xl font-bold text-ink mb-3">3. Purchases, Subscriptions and Free Trials</h2>
+        <h3 class="text-lg font-semibold text-ink mb-2">Bought in an app</h3>
         <p class="text-body leading-relaxed">
-          Where applicable, subscription purchases are processed entirely by Apple through the App Store.
+          Where an app offers a subscription, the purchase is processed entirely by Apple through the App Store.
           We do not have access to your payment information. Subscription status may be managed by
           RevenueCat, our subscription management platform. RevenueCat may collect a pseudonymous user
           identifier to manage your subscription state. No personally identifiable information is shared
-          with RevenueCat. For more information, see
+          with RevenueCat when you buy in an app. For more information, see
           <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer"
             class="text-accent hover:text-accent-deep underline">RevenueCat's Privacy Policy</a>.
         </p>
+
+        <h3 class="text-lg font-semibold text-ink mb-2 mt-6">Bought on our websites, by card</h3>
+        <p class="text-body leading-relaxed">
+          Subscriptions sold on our websites, such as the exam prep on counterweightdispatch.com, don't go
+          through Apple. You pay in a checkout run by RevenueCat and Stripe, and they receive your email
+          address and payment details. Stripe handles your card, and we never see the full number. We can
+          see your email address, what you bought, and whether the subscription is active.
+        </p>
         <p class="text-body leading-relaxed mt-3">
+          We keep that email address and a record of which subscription goes with it on our server, which
+          runs on Cloudflare, so you can sign in and use what you paid for on another device. If you sign
+          in, we email you a link through a service called Resend and set a cookie that keeps you signed
+          in. See
+          <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer"
+            class="text-accent hover:text-accent-deep underline">Stripe's Privacy Policy</a> and
+          <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer"
+            class="text-accent hover:text-accent-deep underline">Resend's Privacy Policy</a>.
+        </p>
+
+        <h3 class="text-lg font-semibold text-ink mb-2 mt-6">Free trials in our apps</h3>
+        <p class="text-body leading-relaxed">
           Some apps that offer a free trial (for example, HealthTrail Medical) check that a trial has not
           already been used on the same device. To do this, the app sends our server a scrambled code (a
           one-way hash) made from an identifier Apple provides for your device, plus the app's name and the
@@ -263,10 +285,12 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
         <ul class="list-disc list-inside text-body space-y-2 mt-3 ml-4">
           <li><strong class="text-ink">Gold-API.com</strong>: for live precious metal spot price data. Requests are made with an API key; no personal data is transmitted.</li>
           <li><strong class="text-ink">Yahoo Finance (public API)</strong>: for historical price and financial data. Standard HTTP requests are made; no personal data is transmitted.</li>
-          <li><strong class="text-ink">RevenueCat</strong>: for subscription management where applicable. See Section 3 above.</li>
+          <li><strong class="text-ink">RevenueCat</strong>: for subscription management where applicable, and the card checkout on our websites. See Section 3 above.</li>
+          <li><strong class="text-ink">Stripe</strong>: handles card payments on our websites. See Section 3 above.</li>
+          <li><strong class="text-ink">Resend</strong>: sends the sign-in links for our websites. See Section 3 above.</li>
           <li><strong class="text-ink">Anthropic (Claude)</strong>: for AI coaching features and SnapLedger's optional AI scanning. See Section 4 above.</li>
           <li><strong class="text-ink">OpenAI</strong>: for HealthTrail Medical's optional AI scanning. See Section 4 above.</li>
-          <li><strong class="text-ink">Cloudflare</strong>: runs the secure relay that passes AI requests along, the free-trial check, the Junkyard Titans game server and the anonymous daily counts for Knock and Oh Good, A Quiz. See Sections 2, 3, 4 and 5 above.</li>
+          <li><strong class="text-ink">Cloudflare</strong>: runs the secure relay that passes AI requests along, the free-trial check, website sign-in, the Junkyard Titans game server and the anonymous daily counts for Knock and Oh Good, A Quiz. See Sections 2, 3, 4 and 5 above.</li>
           <li><strong class="text-ink">Sentry</strong>: for crash reports in Junkyard Titans and Family Lists. See Sections 5 and 6 above.</li>
           <li><strong class="text-ink">Supabase</strong>: the database and sign-in service behind Family Lists. See Section 6 above.</li>
           <li><strong class="text-ink">Google (Gmail)</strong>: sends the one-time sign-in codes for Family Lists. See Section 6 above.</li>
@@ -286,7 +310,7 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
       <section>
         <h2 class="text-xl font-bold text-ink mb-3">9. Data Security</h2>
         <p class="text-body leading-relaxed">
-          Because user data is stored locally on your device (apart from the game data in Section 5, the Family Lists data in Section 6 and the anonymous counts in Section 2), it is protected by your device's
+          Because user data is stored locally on your device (apart from the game data in Section 5, the Family Lists data in Section 6, the website subscription records in Section 3 and the anonymous counts in Section 2), it is protected by your device's
           built-in security features, including device encryption and Face ID/Touch ID where applicable.
           We recommend keeping your device's operating system up to date to benefit from the latest
           security improvements.
@@ -306,8 +330,11 @@ const CONTACT_EMAIL = "info@artificialigknorance.com";
         <h2 class="text-xl font-bold text-ink mb-3">11. Your Rights</h2>
         <p class="text-body leading-relaxed">
           Apart from the Junkyard Titans game data in Section 5 and the Family Lists account and lists in
-          Section 6, which you can erase from inside those apps, we do not collect or store your personal data
-          on our servers, so there is no personal data for us to provide, correct, or delete on your behalf.
+          Section 6, which you can erase from inside those apps, and the email address and subscription
+          record behind a website subscription or sign-in (Section 3), we do not collect or store your
+          personal data on our servers, so there is nothing else for us to provide, correct, or delete on
+          your behalf. To see, correct or delete what we hold from our websites, email us. Deleting it
+          doesn't cancel a subscription, so cancel that first.
           You can delete all locally stored app
           data at any time by uninstalling the app from your device. Data sent to an AI feature
           (Section 4) is not retained by us after your request is answered, so there is nothing to delete
