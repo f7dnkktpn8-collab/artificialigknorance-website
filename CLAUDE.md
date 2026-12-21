@@ -307,13 +307,17 @@ debug text or a typo.
 
 ## Current Session State
 
-Last updated: 2026-12-10: published the privacy update for the anonymous daily
-counts in Oh Good, A Quiz and Knock (policy, quiz FAQ, homepage and About wording).
+Last updated: 2026-12-21: published the removal of the two training-program
+names from the quiz page; three other quiz changes are held, not approved.
 
-**Current focus:** nothing in progress.
+**Current focus:** nothing in progress. Three quiz changes wait on Mike.
 
 **Last shipped:** the website is static, so "shipped" = pushed to `main` and
-Netlify auto-deploys. The last site change is `c8d54f9` (with `5dead3d`),
+Netlify auto-deploys. The last site change is `3d41b8b`, pushed 2026-12-21
+(Mike's yes covered only this): CEIEP and NEIEP removed from the quiz page and
+search data, and the 14 Dec quiz home picture (its year counts add to 485, like
+the page text). Other sessions have also pushed terms and privacy updates
+(through `e5ae277`). Before those, `c8d54f9` (with `5dead3d`),
 pushed 2026-12-10 (Mike said "ship it", asked for by Mission Control for the quiz
 1.0.7 check-in): privacy policy, quiz page FAQ, homepage and About now name the
 anonymous daily count; verified live. Before it, 2026-12-07: the four number
@@ -359,9 +363,15 @@ stay plain app screens inside drawn phone frames on purpose. Use
 could not publish alone because picture counts changed). Monday
 `weekly-appstore-website-sync` runs `npm ci` before its build as of 2026-11-18.
 
-**Uncommitted work queued for next ship:** none.
+**Uncommitted work queued for next ship:** none in this folder.
 
 **Waiting on Mike / open decisions:**
+- **Three held quiz changes** on local branch `quiz-newsletter` (worktree
+  `../artificialigknorance-website-newsletter`), not approved: Google Play link
+  (with a badge-shape fix), 485 to 543 questions, newsletter privacy wording
+  (the policy has changed since 14 Dec, so redo that part against the current
+  page). The store now shows five quiz pictures and its home screen says 543,
+  so refresh the pictures together with the count.
 - **RidgePacker pictures.** The store now has 8 posters (was 6): three new ones
   ("The whole trip, to the gram", "Every gram counted", "Watch it add up") and
   "Know what you carry" dropped. The page grid and captions need an 8-picture
@@ -407,6 +417,9 @@ HealthTrail uses this site's `/privacy/` page as its only privacy policy, and
 SnapLedger's App Store listing link switches when its 1.4.19 ships.)
 
 **Known issues / TODO:**
+- 2026-12-21 picture check: Escalator Field Command's eight store pictures have
+  new addresses, and the quiz has five pictures where the page shows four. Not
+  compared, apart from quiz picture 1.
 - At 320px with double-size text the app pages and About scroll sideways by 64px
   (the decorative blurred circle, and About's two Counterweight cards). Was there
   before this branch.
