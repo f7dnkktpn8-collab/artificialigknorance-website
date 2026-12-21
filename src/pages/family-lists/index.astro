@@ -9,7 +9,7 @@ const APP_ICON = '/images/family-lists-icon.webp';
 const faqs = [
     {
         q: 'What is Family Lists?',
-        a: 'A free app for families. It has a grocery list your household shares, gift wish lists where the person you are buying for never sees what has been bought, and a planner for big family dinners. It runs on iPhone, iPad and Android.'
+        a: 'A free app for families. It has a grocery list your household shares, gift wish lists where the person you are buying for never sees what has been bought, chores for the kids, and a planner for big family dinners. It runs on iPhone, iPad and Android.'
     },
     {
         q: 'Is it free?',
@@ -36,8 +36,12 @@ const faqs = [
         a: "Yes. The list still works, and what you tick off saves once you're back online."
     },
     {
+        q: 'How do chores work?',
+        a: "They're off until you switch on Chores in Settings. Give each kid their jobs: every day, one day a week, every other week, weekends or just once. They tick them off on their own phone. If everything is done by the time you set, they earn a star, and stars buy rewards you choose. You can give or take away stars whenever you like."
+    },
+    {
         q: 'What is Hosting?',
-        a: "It's off until you switch on Hosting in Settings. Then a third tab appears for big family meals: one guest list for the whole extended family, tables and seating, a menu by course with who is bringing what, and a count of plates, forks and chairs against what you own."
+        a: "It's off until you switch on Hosting in Settings. Then you get a tab for big family meals: one guest list for the whole extended family, tables and seating, a menu by course with who is bringing what, and a count of plates, forks and chairs against what you own."
     },
     {
         q: 'Where is my information kept?',
@@ -85,8 +89,8 @@ const pageStructuredData = {
 ---
 
 <Layout
-    title="Family Lists | Shared Grocery List, Gift Lists and Dinner Planner"
-    description="Family Lists is a free grocery list your household shares, gift wish lists where nobody spoils the surprise, and a planner for big family dinners. iPhone, iPad and Android. No ads."
+    title="Family Lists | Shared Grocery List, Gift Lists, Chores and Dinners"
+    description="Family Lists is a free grocery list your household shares, gift wish lists where nobody spoils the surprise, chores for the kids, and a planner for big family dinners. iPhone, iPad and Android. No ads."
     ogImage={APP_ICON}
     twitterCard="summary_large_image"
     smartAppId="6813696329"
@@ -117,9 +121,9 @@ const pageStructuredData = {
                 <h1 class="text-4xl sm:text-5xl font-bold mb-3 text-ink">
                     Family Lists
                 </h1>
-                <p class="text-xl sm:text-2xl text-teal-700 font-medium mb-4">Groceries, gifts, and the big family dinner.</p>
+                <p class="text-xl sm:text-2xl text-teal-700 font-medium mb-4">Groceries, gifts, chores, and the big family dinner.</p>
                 <p class="text-body max-w-2xl mb-6 text-lg">
-                    A grocery list your household shares. Gift lists where nobody spoils the surprise. And a planner
+                    A grocery list your household shares. Gift lists where nobody spoils the surprise. Chores for the kids. And a planner
                     for the dinner where twenty-two people turn up. Free, no ads, on iPhone, iPad and Android.
                 </p>
                 <div class="flex flex-wrap gap-3 justify-center md:justify-start">
@@ -136,6 +140,7 @@ const pageStructuredData = {
         <span class="px-3 py-1 bg-teal-500/20 text-teal-800 rounded-full text-sm">Free, no ads</span>
         <span class="px-3 py-1 bg-teal-500/20 text-teal-800 rounded-full text-sm">Shared grocery list</span>
         <span class="px-3 py-1 bg-teal-500/20 text-teal-800 rounded-full text-sm">Secret gift lists</span>
+        <span class="px-3 py-1 bg-teal-500/20 text-teal-800 rounded-full text-sm">Chores for kids</span>
         <span class="px-3 py-1 bg-teal-500/20 text-teal-800 rounded-full text-sm">Dinner planner</span>
         <span class="px-3 py-1 bg-teal-500/20 text-teal-800 rounded-full text-sm">Works with no signal</span>
         <span class="px-3 py-1 bg-teal-500/20 text-teal-800 rounded-full text-sm">Face ID lock</span>
@@ -151,7 +156,7 @@ const pageStructuredData = {
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-teal-700">Made for standing in the aisle</h3>
-                <p class="text-body">Give items a category and a store (or several) and sort either way, or by who added them. The app learns where you usually buy each thing. Filter down to one store when you're standing in it. No signal? The list still works, and ticks save when you're back online. On iPhone you can put it on your Home Screen with a widget.</p>
+                <p class="text-body">Give items a category and a store (or several) and sort either way, or by who added them. The app learns where you usually buy each thing. Filter down to one store when you're standing in it. No signal? The list still works, and ticks save when you're back online. The cart clears itself after 3 hours, and a history keeps track of what got bought, and by whom. On iPhone you can put it on your Home Screen with a widget.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-teal-700">Gift lists with no spoilers</h3>
@@ -166,12 +171,20 @@ const pageStructuredData = {
                 <p class="text-body">Bought something? Leave yourself a note on it, like where it's hidden, and a tag like Christmas. Keep private gift ideas for someone, or a private list only one person sees, like stocking stuffers for your partner. The person it's for never sees any of it. Gift History keeps a record of everything you've bought. Birthday reminders give you a heads-up a week before each one, and after Christmas or your birthday you tick off what you got and it comes off your list.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
+                <h3 class="text-xl font-bold mb-2 text-teal-700">What you spent, just for you</h3>
+                <p class="text-body">Save what you paid for a gift and a photo of the receipt. Only you can see them. You can also pull up everything you bought for one person, with the total.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-teal-700">Blabbermouth Mode</h3>
                 <p class="text-body">If someone in the family can't keep a secret, turn this on for them and pick whose lists they can't see purchases on. They can still add and buy gifts. They just can't spoil the surprises. You can even keep it secret from them.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
+                <h3 class="text-xl font-bold mb-2 text-teal-700">Chores and stars</h3>
+                <p class="text-body">Switch on Chores in Settings and give each kid their jobs: every day, one day a week, every other week, weekends or just once. Kids tick them off on their own phone. Get everything done by the time you set and they earn a star, then spend stars on rewards you set, like picking the movie. Give or take away stars whenever you like, and leave them a sticky note. In Vancouver, garbage and green bin jobs follow your real pickup days.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-teal-700">Hosting</h3>
-                <p class="text-body">Hosting Christmas dinner for 22? Switch on Hosting in Settings for a third tab. Keep one guest list for the whole extended family, grouped into parties, with children and high chairs counted separately. Set up tables, put them in order and pick who sits where. A full table won't take anyone else. Plan the menu by course and hand dishes out, so you know who's bringing the potatoes and which dish is still nobody's job.</p>
+                <p class="text-body">Hosting Christmas dinner for 22? Switch on Hosting in Settings. Keep one guest list for the whole extended family, grouped into parties, with children and high chairs counted separately. Set up tables, put them in order and pick who sits where. A full table won't take anyone else. Plan the menu by course and hand dishes out, so you know who's bringing the potatoes and which dish is still nobody's job.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-teal-700">Start from last year</h3>
