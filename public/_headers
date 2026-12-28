@@ -13,3 +13,13 @@
 # Powers the Escalator Field Command in-app event deep link into the Field Guide.
 /.well-known/apple-app-site-association
   Content-Type: application/json
+
+# Built files have a fingerprint in their name, so browsers may keep them.
+/_astro/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+# The Cloudflare working address is a second copy of the site: keep it out of
+# search engines. Does not apply to artificialigknorance.com.
+https://artificialigknorance-website.snapledger-ai.workers.dev/*
+  X-Robots-Tag: noindex, nofollow

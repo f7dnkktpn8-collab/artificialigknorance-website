@@ -7,7 +7,7 @@ Live at https://artificialigknorance.com.
 ## Stack
 
 - **Astro** + Tailwind (via `src/styles/globals.css`), Inter Variable font
-- Deployed to **Netlify** on push to `main`
+- Published to **Cloudflare** with `bash scripts/publish.sh`. Pushing to `main` does not publish.
   (repo: `github.com/f7dnkktpn8-collab/artificialigknorance-website (renamed 2026-11-14, was astro-platform-starter)`)
 - **Domain `artificialigknorance.com`:** registered at **GoDaddy**, but
   DNS is delegated to **Netlify** (NS1 nameservers `DNS{1-4}.P06.NSONE.NET`).
@@ -27,9 +27,8 @@ Live at https://artificialigknorance.com.
   A17.3/B44 search terms, funnels to Escalator Field Command),
   `family-lists/index.astro`, `junkyard-titans.astro`, `knock.astro`, `about.astro`,
   `privacy.astro`, `terms.astro`, and `family-lists/delete-account.astro`
-  (account-deletion page for the Family Lists app). The Astro starter demo pages (`blobs/`,
-  `edge/`, `image-cdn/`, `revalidation/`, `api/`) are inherited and
-  `Disallow`-ed in robots.txt.
+  (account-deletion page for the Family Lists app). The Astro starter demo pages were removed in the
+  Cloudflare move, so the whole site is plain files.
 - **Look: "Daylight"** (light, Apple-style, redesigned Oct 2026 from the old
   dark-blue `#355c7d` glass look). Tokens live in the `@theme` block of
   `src/styles/globals.css`: page `bg-paper` `#fbfbfd`, text `text-ink`
@@ -259,8 +258,10 @@ debug text or a typo.
 
 - `npm run dev` (port 4321) or via `.claude/launch.json` for the
   preview MCP.
-- `npm run build` → `dist/` (full SSR build with sitemap).
-- Deploy: `git push origin main` → Netlify auto-builds.
+- `npm run build` → `dist/` (plain files with sitemap).
+- Publish: commit, `git push origin main`, then `bash scripts/publish.sh`. It refuses unsaved or
+  unpushed work and must end with "PUBLISHED:". `scripts/cloudflare-redirects.mjs` adds the
+  permanent no-slash redirects.
 - **Never push without explicit "ship it" from Mike**, EXCEPT the
   automated weekly App Store sync below, which has its own standing
   authorization to push straight to `main`.
