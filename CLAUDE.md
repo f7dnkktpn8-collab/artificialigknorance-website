@@ -200,7 +200,7 @@ Old anchors still exist: `#apps`, `#industry`, `#health`, `#financial`,
   SnapLedger and RidgePacker, so none of those may claim "no telemetry" or "nothing
   leaves the phone". Escalator sends anonymous usage counts and survey answers, and
   a Field Guide question goes to Anthropic's Claude (logged with a random ID, deleted
-  after two years); its records stay on the phone otherwise. The four Watcher apps
+  after one year; the usage counts and survey answers after two); its records stay on the phone otherwise. The four Watcher apps
   send price-alert targets (target price, currency, Apple notification address) to
   our Cloudflare server. RidgePacker's optional AI scan sends the photo to OpenAI.
   Family Lists also holds chores, bin-day address (sent to ReCollect), birthdays
