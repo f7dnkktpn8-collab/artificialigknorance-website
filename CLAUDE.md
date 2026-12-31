@@ -75,7 +75,7 @@ Live at https://artificialigknorance.com.
 | Family Lists | 6813696329 | us | teal | shipping (also Google Play) |
 | Junkyard Titans | 6826464717 | us | amber | shipping (also Google Play) |
 | Knock - Code Keeper | 6841531644 | us | amber | live 2026-12-02 (iPhone + Apple Watch, free) |
-| Oh Good, A Quiz | 6837857538 | us | hard-hat yellow/navy | live 2026-12-07 (iPhone + iPad; Android live 2026-12-14; free until the end of 8 Jan 2027, then 10 free questions and a paid Pro plan) |
+| Oh Good, A Quiz | 6837857538 | us | hard-hat yellow/navy | live 2026-12-07 (iPhone + iPad; Android live 2026-12-14; free for good, every question, no subscription) |
 
 **Not on the site on purpose:** Clock-In Everyday (6791800212; Mike, 2026-12-07:
 "remove clock-in"; still on the App Store, so `privacy.astro` keeps covering its AI
@@ -178,12 +178,10 @@ Old anchors still exist: `#apps`, `#industry`, `#health`, `#financial`,
   Ghost; checked against the Counterweight `site/worker.js` 2026-12-14), so
   never write that the quiz has no sign-up or sends nothing you type. The quiz is
   also on Google Play (live 2026-12-14, `com.artificialigknorance.apprenticeprep`):
-  link it wherever the App Store link is. Quiz pricing (checked 2026-12-30): every
-  question is free until the end of 8 January 2027, then the first 10 questions and
-  the flashcards stay free and Oh Good, A Quiz Pro (monthly or yearly) unlocks the
-  rest. The site says "first 10 questions free" so it stays true before and after
-  that date, and gives the date only in the quiz FAQ. Don't write "free right now"
-  or list prices (the app shows them in the buyer's own currency).
+  link it wherever the App Store link is. Quiz pricing (Mike, 2026-12-30): the quiz is
+  free for good, every question, with no subscription and no plan to charge. The site
+  says plain "Free". Never write "free right now", "first 10 questions free", a
+  free-until date, "Pro", or any price for it.
   **Never name CEIEP or NEIEP on this site's quiz pages, pictures or search data**
   (Mike, 2026-12-08: their lawyer asked; see the quiz and Counterweight notes).
   Say "the national Canadian elevator curriculum" and "the union's eight
@@ -197,7 +195,16 @@ Old anchors still exist: `#apps`, `#industry`, `#health`, `#financial`,
   name and progress on our Cloudflare server, plus an optional Leaders board
   with approximate location. Both have their own sections in `privacy.astro`
   (Sections 5 and 6): keep them in step with the apps.
-  Before changing any privacy claim, read the app's relay code
+  Audit 2026-12-30 (checked against the apps' code and servers): Sentry crash
+  reports go out from Junkyard Titans, Family Lists, Escalator, HealthTrail,
+  SnapLedger and RidgePacker, so none of those may claim "no telemetry" or "nothing
+  leaves the phone". Escalator sends anonymous usage counts and survey answers, and
+  a Field Guide question goes to Anthropic's Claude (logged with a random ID, deleted
+  after two years); its records stay on the phone otherwise. The four Watcher apps
+  send price-alert targets (target price, currency, Apple notification address) to
+  our Cloudflare server. RidgePacker's optional AI scan sends the photo to OpenAI.
+  Family Lists also holds chores, bin-day address (sent to ReCollect), birthdays
+  and receipt photos. Before changing any privacy claim, read the app's relay code
   (`~/Dev/ArtificialIgknorance/<app>/ai-worker` or `cloudflare-worker`). Also,
   OpenAI's own words: API data is not used for training, and may be kept up to
   30 days for abuse checks. Recheck https://developers.openai.com/api/docs/guides/your-data
@@ -319,17 +326,25 @@ debug text or a typo.
 
 ## Current Session State
 
-Last updated: 2026-12-21: published the removal of the two training-program
-names from the quiz page; three other quiz changes are held, not approved.
+Last updated: 2026-12-31: published the quiz changes (free for good, 543
+questions, Google Play link) and the 30 Dec accuracy audit fixes with the new
+privacy wording; picture and policy decisions below wait on Mike.
 
-**Current focus:** nothing in progress. Three quiz changes wait on Mike.
+**Current focus:** nothing in progress.
 
 **Last shipped:** the website is static, so "shipped" = pushed to `main` and
-Netlify auto-deploys. The last site change is `3d41b8b`, pushed 2026-12-21
-(Mike's yes covered only this): CEIEP and NEIEP removed from the quiz page and
-search data, and the 14 Dec quiz home picture (its year counts add to 485, like
-the page text). Other sessions have also pushed terms and privacy updates
-(through `e5ae277`). Before those, `c8d54f9` (with `5dead3d`),
+Netlify auto-deploys. Pushed 2026-12-31 (Mike's yes in chat covered only the
+waiting website fixes and the new privacy wording): eight commits, from the quiz
+Google Play link (`1901191`) to this notes update. Quiz: 543 questions, plain "Free"
+(no paid plan), four refreshed pictures, Google Play link, newsletter in the privacy
+policy. Audit: privacy policy rewritten to match what the apps really send,
+RidgePacker described as free, Junkyard Titans "the Road", Watchers 12 currencies
+and Signals tab and the current Lithium stocks, Copper Lifetime, and corrections to
+Knock, HealthTrail, SnapLedger, Family Lists, Escalator and About. The terms example
+is the Field Guides, and the weekly sync fix (a hidden or unreachable app keeps its
+saved text) went with it. Privacy and terms are dated December 31, 2026. Before
+that, `3d41b8b` (2026-12-21) removed CEIEP and NEIEP from the quiz page and search
+data. Before it, `c8d54f9` (with `5dead3d`),
 pushed 2026-12-10 (Mike said "ship it", asked for by Mission Control for the quiz
 1.0.7 check-in): privacy policy, quiz page FAQ, homepage and About now name the
 anonymous daily count; verified live. Before it, 2026-12-07: the four number
@@ -378,16 +393,19 @@ could not publish alone because picture counts changed). Monday
 **Uncommitted work queued for next ship:** none in this folder.
 
 **Waiting on Mike / open decisions:**
-- **Three held quiz changes** on local branch `quiz-newsletter` (worktree
-  `../artificialigknorance-website-newsletter`), not approved: Google Play link
-  (with a badge-shape fix), 485 to 543 questions, newsletter privacy wording
-  (the policy has changed since 14 Dec, so redo that part against the current
-  page). The store now shows five quiz pictures and its home screen says 543,
-  so refresh the pictures together with the count.
-- **RidgePacker pictures.** The store now has 8 posters (was 6): three new ones
-  ("The whole trip, to the gram", "Every gram counted", "Watch it add up") and
-  "Know what you carry" dropped. The page grid and captions need an 8-picture
-  layout; asked 2026-12-01, not answered.
+- **Store pictures that differ from the site** (checked 2026-12-30), each needs
+  Mike's layout call, and each page must stay at a multiple of its grid columns.
+  RidgePacker: the store has 8 posters, the site shows 6 (new: "The whole trip, to
+  the gram", "Every gram counted", "Watch it add up"; "Know what you carry" is
+  gone). Family Lists: a new "Chores that actually get done" poster. Knock: a new
+  8-poster dark set, the site shows 10 older mixed-style pictures. SnapLedger: the
+  site and the store both still show the old design (BILLS|SUBS tabs) while the app
+  is 1.5.3; new posters sit in `SnapLedger/store_posters_2026-12-02/out/` but are
+  not on the store.
+- **Family Lists and children.** Privacy Section 8 says the apps are "not directed
+  at children under 13", but Chores has kids ticking chores on their own phones.
+  Mike's policy call. The deletion sentence may also be too absolute (purchase marks
+  stay as "Bought by someone who left").
 - **Question rows snap open.** The `<details>` FAQ rows on the homepage and app
   pages open instantly. Offered 2026-11-27 to make them slide like the phone
   box; needs his yes.
@@ -395,16 +413,17 @@ could not publish alone because picture counts changed). Monday
 - **Picture check on a schedule.** The pictures check only runs when someone
   runs it. Offered to Mike: add it to the Monday description job, publishing
   plain same-count swaps and preparing the rest. Not decided.
-- **Read the new Family Lists section in `privacy.astro` (Section 6).** It is
-  legal text I wrote from the app's real data flows (account sign-in, Supabase US
-  servers, Gmail sign-in codes, Sentry, delete-account steps). Mike has not
-  reviewed it line by line.
-- **Lifetime plan for Copper, Silver and Lithium.** Add `lifetime: '$24.99'` in
-  `src/data/pricing.ts` for each only when it can really be bought in the live
-  app (Copper's live build 64 lacks the paywall option; Silver's and Lithium's
-  Lifetime purchases were `MISSING_METADATA` at Apple on 2026-10-04). Their App
-  Store text already says Lifetime plans are available, which is ahead of
-  reality (the metals session owns that).
+- **Read the privacy policy (`privacy.astro`).** It is legal text I wrote from the
+  apps' real data flows, rewritten 2026-12-30 (intro, Sections 1, 2, 4, 6, 7, 9, 11)
+  and live since 2026-12-31. Mike has not read it line by line, nor the Family Lists
+  section (Section 6) from before.
+- **Lifetime plan for Silver and Lithium, and trial lengths.** Gold and Copper show
+  Lifetime ($24.99; Copper's was added 2026-12-30 after its live App Store page
+  listed it). Silver and Lithium list only Monthly $1.99 and Yearly $9.99 there,
+  though their store text says Lifetime is available. Add `lifetime: '$24.99'` in
+  `src/data/pricing.ts` only when it can really be bought (check App Store
+  Connect). The trial lengths in that file (Gold and Silver 3 days, Copper and
+  Lithium 7) were last confirmed 2026-10-12.
 - **Brazil section wording.** The privacy contact (encarregado) is
   info@artificialigknorance.com with no personal name. If Mike wants a named
   contact or a lawyer's check, edit the "If you are in Brazil (LGPD)" part of
@@ -429,18 +448,23 @@ HealthTrail uses this site's `/privacy/` page as its only privacy policy, and
 SnapLedger's App Store listing link switches when its 1.4.19 ships.)
 
 **Known issues / TODO:**
-- 2026-12-21 picture check: Escalator Field Command's eight store pictures have
-  new addresses, and the quiz has five pictures where the page shows four. Not
-  compared, apart from quiz picture 1.
+- Checked 2026-12-30: all eleven store icons match the site, Escalator's eight
+  store pictures match, and every link and picture on the 18 pages answers 200.
+- **Do not take the metals apps' old store wording.** Their App Store text is stale
+  ("10 currencies", Piedmont/PLL, 10Y chart). The Monday sync copies store text onto
+  pages only when the store text changes, but if it ever proposes those old facts,
+  hold it (the app really has 12 currencies, ALB, SQM, SGML, LAC and GNENF, and
+  ranges 1D to 5Y and ALL). The metals session owns the store text.
+- **Outside the website** (other sessions): the Counterweight site's Escalator
+  privacy page says a Cloudflare AI model writes Field Guide answers, but it is
+  Anthropic's Claude; Junkyard Titans' Google Play listing is stale ("7 lines",
+  "22 hats", the Arena); SnapLedger's project notes (section 14) say OpenAI where
+  the app uses Anthropic.
 - At 320px with double-size text the app pages and About scroll sideways by 64px
   (the decorative blurred circle, and About's two Counterweight cards). Was there
   before this branch.
 - The `astro-dev` preview tool serves the main folder, not a worktree. Check
   worktree builds by serving their `dist`.
-- Checks run 2026-12-07: RidgePacker (2.1.8) and Junkyard Titans (2.2.7) have new
-  descriptions for the Monday sync. Nine apps report a new icon address (not yet
-  compared; earlier ones looked identical). Family Lists' left-off cover poster
-  changed. RidgePacker's 8 posters are the open item above.
 - The "Smart App Banner default" is Escalator Field Command. If a different
   app becomes priority, change the default in `Layout.astro`.
 - Inner pages were re-skinned (colors and cards), not re-laid-out.
