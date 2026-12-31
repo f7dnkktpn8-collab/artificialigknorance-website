@@ -44,7 +44,11 @@ async function fetchApp({ id, cc }) {
   if (!res.ok) throw new Error(`HTTP ${res.status} for ${id}`);
   const data = await res.json();
   const r = (data.results || [])[0];
-  if (!r) throw new Error(`No App Store result for ${id} (${cc})`);
+  if (!r) {
+    const gone = new Error(`No App Store result for ${id} (${cc})`);
+    gone.notOnStore = true;
+    throw gone;
+  }
   return {
     description: (r.description || '').trim(),
     version: r.version || '',
@@ -99,7 +103,11 @@ for (const app of APPS) {
       console.log(`ok    ${app.name} — unchanged (v${live.version})`);
     }
   } catch (err) {
-    console.log(`ERROR ${app.name} — ${err.message}`);
+    // An app that is hidden, removed or briefly unreachable must not wipe its saved text,
+    // so keep the old entry and say so. The website page is never touched by this script.
+    if (baseline[app.id]) current[app.id] = baseline[app.id];
+    if (err.notOnStore) console.log(`GONE  ${app.name} — not on the App Store right now (hidden or removed). Saved text kept, page left alone.`);
+    else console.log(`ERROR ${app.name} — ${err.message}. Saved text kept.`);
   }
 }
 
