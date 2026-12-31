@@ -22,15 +22,15 @@ const faqs = [
     },
     {
         q: 'Does it work without an internet connection?',
-        a: 'Yes. The app is fully offline-first. Everything works in elevator pits, mechanical rooms, basements, and any other low-signal environment where escalator work actually happens. Your data lives on the device, with automatic daily backups, an optional daily backup to your own iCloud Drive (off unless you turn it on), and one export file carries your records, photos and manuals to a new phone or a coworker.'
+        a: 'Yes. Your route, tests, hours and documents all work with no signal, in elevator pits, mechanical rooms, basements, and any other low-signal environment where escalator work actually happens. A new Field Guide question needs a connection. Your data lives on the device, with automatic daily backups that protect you from slips, an optional daily backup to your own iCloud Drive (off unless you turn it on), and one export file that carries your records, photos and manuals to a new phone or a coworker.'
     },
     {
         q: 'Do I need to create an account?',
-        a: 'No. Zero credentials, zero signups, zero cloud accounts. Open the app and start working. Your data never leaves your iPhone or iPad unless you choose to back it up or export it yourself.'
+        a: 'No. Zero credentials, zero signups, zero cloud accounts. Open the app and start working. Your routes, units and test records stay on your iPhone or iPad unless you choose to back them up or export them yourself.'
     },
     {
         q: 'Is my data private?',
-        a: '100%. The app is on-device by design: nothing about your routes, units, inspections, or compliance records is sent to a server. There is no analytics SDK, no third-party data sharing, no telemetry.'
+        a: 'Your routes, units, test records, photos and documents stay on your phone, and we never see them. The app does send a few things: crash reports, a few anonymous usage counts, your subscription status, and, if you ask the Field Guide, that question. There are no ads, no tracking across other apps and no account.'
     },
     {
         q: 'Who is it built for?',
@@ -66,7 +66,7 @@ const faqs = [
     },
     {
         q: 'How much does it cost?',
-        a: `Escalator Field Command is free to download, and the free version keeps up to three of your own escalators. The Field Guide is a Pro feature, unlocked with an optional in-app subscription. ${trialSentence('escalator-field-command')} See the App Store listing for current Pro pricing.`
+        a: `Escalator Field Command is free to download, and the free version keeps up to three of your own escalators. Pro unlocks unlimited escalators and every feature, including the Field Guide, with an optional in-app subscription. ${trialSentence('escalator-field-command')} See the App Store listing for current Pro pricing.`
     }
 ];
 
@@ -110,7 +110,7 @@ const pageStructuredData = {
 
 <Layout
     title="Escalator Field Command | iOS and Android App for Escalator Mechanics"
-    description="The iOS and Android app built for escalator mechanics. Maintenance routes, Category 1 testing, SSPI compliance, a searchable safety-code Field Guide, and inspection logs, offline-first, 100% on-device, no account required."
+    description="The iOS and Android app built for escalator mechanics. Maintenance routes, Category 1 testing, SSPI compliance, a searchable safety-code Field Guide, and inspection logs, offline-first, your records stay on your phone, no account required."
     ogImage={APP_ICON}
     twitterCard="summary_large_image"
     smartAppId="6756789866"
@@ -173,7 +173,7 @@ const pageStructuredData = {
         <span class="px-3 py-1 bg-blue-500/20 text-accent rounded-full text-sm">iPhone &amp; iPad</span>
         <span class="px-3 py-1 bg-blue-500/20 text-accent rounded-full text-sm">Offline-first</span>
         <span class="px-3 py-1 bg-blue-500/20 text-accent rounded-full text-sm">Zero account</span>
-        <span class="px-3 py-1 bg-blue-500/20 text-accent rounded-full text-sm">100% on-device</span>
+        <span class="px-3 py-1 bg-blue-500/20 text-accent rounded-full text-sm">Records stay on your phone</span>
         <span class="px-3 py-1 bg-blue-500/20 text-accent rounded-full text-sm"
             >Category 1 testing</span
         >
@@ -343,13 +343,13 @@ const pageStructuredData = {
                 <h3 class="text-xl font-bold mb-2 text-accent">Works offline</h3>
                 <p class="text-body">
                     Mechanical rooms, basements, and pit-level work don't have a signal. The app
-                    doesn't care. Everything works offline and syncs nowhere unless you choose.
+                    doesn't care. Your route, tests, hours and documents all work offline and sync nowhere unless you choose. A new Field Guide question needs a connection.
                 </p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-accent">Daily backups &amp; one-file export</h3>
                 <p class="text-body">
-                    Automatic daily backups so a lost or replaced phone never means lost records.
+                    Automatic daily backups protect you from slips, but they live inside the app on the phone.
                     Want a copy off the phone? Turn on the optional daily backup to your own
                     iCloud Drive. It stays off unless you turn it on.
                     One export file carries your records, photos and manuals to a new phone or a
@@ -520,10 +520,11 @@ const pageStructuredData = {
                     2
                 </div>
                 <div>
-                    <h3 class="font-semibold text-lg mb-1">100% on-device</h3>
+                    <h3 class="font-semibold text-lg mb-1">Records stay on your phone</h3>
                     <p class="text-body">
-                        No telemetry, no analytics SDKs, no third-party data sharing. Your route data,
-                        compliance logs, and contacts never leave your phone.
+                        Your route data, compliance logs, and contacts stay on your phone, and we never see them.
+                        The app sends crash reports, a few anonymous usage counts and your subscription status,
+                        and a Field Guide question goes to our server to be answered.
                     </p>
                 </div>
             </div>

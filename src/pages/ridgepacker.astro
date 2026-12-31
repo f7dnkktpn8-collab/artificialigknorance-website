@@ -1,6 +1,5 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { trialSentence } from '../data/pricing';
 
 const SITE_URL = 'https://artificialigknorance.com';
 const APP_STORE_URL = 'https://apps.apple.com/us/app/ridgepacker/id6766699306';
@@ -9,7 +8,7 @@ const APP_ICON = '/images/ridgepacker-icon.webp';
 const faqs = [
     {
         q: 'What is RidgePacker?',
-        a: 'RidgePacker is the iPhone and iPad app for hikers, backpackers, and weekend adventurers who actually plan what goes in their pack. Keep a master catalog of every piece of gear with photo, weight, brand, and notes, then build a packing list for any trip in seconds. Track packed weight versus total weight, nest a day-pack sublist under any trip, keep a permanent Everyday Carry list, and export trips as a clean printable PDF.'
+        a: 'RidgePacker is the iPhone and iPad app for hikers, backpackers, and weekend adventurers who actually plan what goes in their pack. Keep a master catalog of every piece of gear with photo, weight, brand, and notes, then build a packing list for any trip in seconds. Track packed weight versus total weight, add sublists to any trip, keep a permanent Everyday Carry list, and export trips as a clean printable PDF.'
     },
     {
         q: 'How do I build a packing list for a trip?',
@@ -17,7 +16,7 @@ const faqs = [
     },
     {
         q: 'What is a sublist?',
-        a: 'A sublist is a child trip nested under a parent trip, for example, a "Day Pack" under "Machu Picchu" containing just the gear you take on day hikes. Items in a sublist are automatically counted as part of the parent trip too, so nothing gets double-booked or forgotten. Each trip can have one sublist, one level deep.'
+        a: 'A sublist is a smaller pack nested inside a trip, for example a "Day Pack" under "Machu Picchu" holding just the gear you take on day hikes. A trip can have as many sublists as you like, and inside a sublist you can group gear into modular pouches, like a first-aid kit or a cook set. Pack, sublist and pouch make three levels, and each one adds up its own weight and counts toward the trip, so nothing gets double-booked or forgotten.'
     },
     {
         q: 'What is the Everyday Carry (EDC) tab?',
@@ -33,15 +32,15 @@ const faqs = [
     },
     {
         q: 'Are my photos and gear data stored in the cloud?',
-        a: 'No. Everything lives on your device. No accounts, no cloud sync, no analytics, no tracking. If you want to move data to another device, use the JSON export, you control where it goes.'
+        a: 'No. Your gear and trips are stored on your device, with no accounts and no cloud sync. Two things do leave it: if you use the optional AI scanner, the photos you pick are sent to an AI service to read them and are not kept, and crash reports go to Sentry. To move your data to another device, use the JSON export, you control where it goes.'
     },
     {
         q: 'Will it work on my iPad?',
         a: 'Yes. RidgePacker is a universal app: same code, runs natively on iPhone and iPad. iOS 17 or later is required.'
     },
     {
-        q: 'What does Pro cost?',
-        a: `Free to download. The Gear catalog is always free. The Trips and Everyday Carry tabs are unlocked with RidgePacker Pro, monthly or yearly auto-renewing subscription. ${trialSentence('ridgepacker')} Tap Settings inside the app for current pricing in your region.`
+        q: 'Does it cost anything?',
+        a: 'No. RidgePacker is free to download, every feature is included, and there is no subscription and no account.'
     }
 ];
 
@@ -69,7 +68,7 @@ const pageStructuredData = {
 
 <Layout
     title="RidgePacker | Hiking & Backpacking Gear and Packing-List App"
-    description="Master gear catalog with photos and weights, per-trip packing lists with day-pack sublists, Everyday Carry tracking, PDF export, and JSON backup. Free iPhone and iPad app for hikers and backpackers. Private: everything stays on your device."
+    description="Master gear catalog with photos and weights, per-trip packing lists with day-pack sublists, Everyday Carry tracking, PDF export, and JSON backup. Free iPhone and iPad app for hikers and backpackers, with no subscription. Your gear and trips are stored on your device."
     ogImage={APP_ICON}
     twitterCard="summary_large_image"
     smartAppId="6766699306"
@@ -121,7 +120,7 @@ const pageStructuredData = {
         <span class="px-3 py-1 bg-sky-500/20 text-sky-700 rounded-full text-sm">Everyday Carry</span>
         <span class="px-3 py-1 bg-sky-500/20 text-sky-700 rounded-full text-sm">Home Screen search</span>
         <span class="px-3 py-1 bg-sky-500/20 text-sky-700 rounded-full text-sm">PDF + JSON export</span>
-        <span class="px-3 py-1 bg-sky-500/20 text-sky-700 rounded-full text-sm">No cloud, no tracking</span>
+        <span class="px-3 py-1 bg-sky-500/20 text-sky-700 rounded-full text-sm">Stored on your device</span>
     </section>
 
     <!-- What it does -->
@@ -142,7 +141,7 @@ const pageStructuredData = {
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-sky-700">Day-pack sublists</h3>
-                <p class="text-body">Nest a sublist under any trip for short side trips and day hikes. Items cascade up automatically, what's in the day pack is also counted in the parent trip's load. One level deep, one sublist per trip.</p>
+                <p class="text-body">Nest a sublist under any trip for short side trips and day hikes. Items cascade up automatically, what's in the day pack is also counted in the parent trip's load. A trip can have as many sublists as you like, and gear inside them can be grouped into modular pouches.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-sky-700">Everyday Carry</h3>
@@ -162,7 +161,7 @@ const pageStructuredData = {
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-sky-700">Privacy first</h3>
-                <p class="text-body">Everything is stored on your device. No accounts, no cloud sync, no analytics, no tracking. Your gear and trips are yours.</p>
+                <p class="text-body">Your gear and trips are stored on your device, with no accounts and no cloud sync. The optional AI scanner sends the photos you pick to an AI service to read them, and they are not kept. Crash reports go to Sentry. Your gear and trips are yours.</p>
             </div>
         </div>
     </section>
@@ -292,7 +291,7 @@ const pageStructuredData = {
     <!-- Final CTA -->
     <section class="text-center mb-16 bg-gradient-to-br from-sky-500/15 to-cyan-500/15 rounded-3xl p-8 md:p-12 border border-sky-400/20">
         <h2 class="text-3xl sm:text-4xl font-bold mb-4">Get RidgePacker</h2>
-        <p class="text-body text-lg mb-8 max-w-2xl mx-auto">Free download on the App Store. Built for iPhone and iPad. Everything stays on your device.</p>
+        <p class="text-body text-lg mb-8 max-w-2xl mx-auto">Free download on the App Store. Built for iPhone and iPad. Your gear stays on your device.</p>
         <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" class="inline-block transition-transform duration-200 hover:scale-105" aria-label="Download on the App Store"><img src="/images/appstore-badge.svg" alt="Download on the App Store" class="h-14 w-auto" loading="lazy" /></a>
         <p class="mt-6 text-sm text-muted">Or browse <a href="/" class="text-sky-700 hover:text-sky-900 underline">all Artificial Igknorance apps</a>.</p>
     </section>

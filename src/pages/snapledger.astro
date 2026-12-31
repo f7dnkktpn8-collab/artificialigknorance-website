@@ -19,12 +19,12 @@ const faqs = [
         a: 'No. SnapLedger does not connect to your bank, your credit card, or any financial institution. It works from photos and manual entry only. That means no third-party login, no Plaid token, and no risk of account credentials leaking.'
     },
     {
-        q: 'Can it detect Apple subscriptions automatically?',
-        a: 'Yes. The subscription scanner reliably picks up iCloud+, Apple Music, Apple TV+, AppleCare+, and other Apple subscriptions, and skips anything you already track to avoid duplicates.'
+        q: 'Can it read my Apple subscriptions?',
+        a: 'Yes, from a screenshot. Take a screenshot of your Apple Subscriptions page and the subscription scanner reads iCloud+, Apple Music, Apple TV+, AppleCare+, and other Apple subscriptions from it, skipping anything you already track to avoid duplicates. The screenshot is read by the same AI service as a bill scan.'
     },
     {
         q: 'Is my financial data private?',
-        a: 'Yes. Your bills, receipts, and subscriptions are stored on your iPhone, with no cloud sync, no analytics SDK, and no third-party data sharing. The one thing that leaves your phone is a photo or file you choose to scan: it is sent to our AI provider to read it, we do not keep it, and it is not used to train their models. Everything else stays with you.'
+        a: 'Yes. Your bills, receipts, and subscriptions are stored on your iPhone, with no cloud sync, no ads and no analytics. Two things leave your phone: a photo or file you choose to scan, which is sent to an AI provider to read it (we do not keep it, and it is not used to train their models), and anonymous crash reports. Everything else stays with you.'
     },
     {
         q: 'Do I need to create an account?',
@@ -130,8 +130,8 @@ const pageStructuredData = {
                 <p class="text-body">The first line on Home tells you how the month is going: what has arrived, which regular bills are still on their way, and what you usually pay by month end. The Year tab shows which months cost the most, and every bill shows what you usually pay, with last year drawn next to this year. Insights flag a bill that hasn't arrived yet, one that's gone up three months in a row, or one that's well above what you usually pay.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
-                <h3 class="text-xl font-bold mb-2 text-green-700">Apple subscription detection</h3>
-                <p class="text-body">Automatically picks up iCloud+, Apple Music, Apple TV+, AppleCare+, and other Apple subscriptions. Skips duplicates so the list stays clean.</p>
+                <h3 class="text-xl font-bold mb-2 text-green-700">Apple subscription scan</h3>
+                <p class="text-body">Screenshot your Apple Subscriptions page and SnapLedger reads iCloud+, Apple Music, Apple TV+, AppleCare+, and other Apple subscriptions from it. Skips duplicates so the list stays clean.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-green-700">Price changes, caught for you</h3>

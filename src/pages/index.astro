@@ -14,11 +14,11 @@ const faqs = [
     },
     {
         q: 'Is my data really private?',
-        a: 'Yes. There are no advertising trackers and no third-party analytics, and nothing is sold. Most apps keep everything on your device, and backing up or exporting is something you trigger yourself. The exceptions are the AI features (photo scanning in HealthTrail Medical and SnapLedger), the shared lists in Family Lists, the online parts of Junkyard Titans, the encrypted backup Knock keeps in your own iCloud, and the anonymous daily count Knock and Oh Good, A Quiz send us. The privacy section names each one, and the Privacy Policy has the detail.'
+        a: 'Yes. There are no advertising trackers and no third-party analytics, and nothing is sold. Most apps keep everything on your device, and backing up or exporting is something you trigger yourself. The exceptions are the AI features (photo scanning in HealthTrail Medical, SnapLedger and RidgePacker, and the Field Guide in Escalator Field Command), the shared lists in Family Lists, the online parts of Junkyard Titans, the encrypted backup Knock keeps in your own iCloud, the anonymous counts Knock, Oh Good, A Quiz and Escalator Field Command send us, price alerts in the Watcher apps, and crash reports, which go to Sentry. The privacy section names each one, and the Privacy Policy has the detail.'
     },
     {
         q: 'Are the apps available outside the United States?',
-        a: 'Yes, in most countries. The Watcher apps support 10 or more currencies with live prices. Everything is built for iPhone. Escalator Field Command, Oh Good, A Quiz, RidgePacker, Family Lists and Junkyard Titans also run on iPad. Knock has an Apple Watch app too. Escalator Field Command, Oh Good, A Quiz, Family Lists and Junkyard Titans are on Android too.'
+        a: 'Yes, in most countries. The Watcher apps support 10 or more currencies with live prices. Everything is built for iPhone. The Watcher apps, Escalator Field Command, Oh Good, A Quiz, RidgePacker, Family Lists and Junkyard Titans also run on iPad. Knock has an Apple Watch app too. Escalator Field Command, Oh Good, A Quiz, Family Lists and Junkyard Titans are on Android too.'
     },
     {
         q: 'What does "Artificial Igknorance" mean?',
@@ -64,9 +64,9 @@ const everyday = [
         tint: 'junk',
         shots: [
             ['jt-crusher', 'Junkyard Titans poster titled Crush Scrap, showing the block puzzle grid filling with colored blocks', 640, 1391],
-            ['jt-arena', 'Junkyard Titans poster titled Beat Preston, showing two robots facing off in the Arena with Attack and Guard buttons', 640, 1391]
+            ['jt-arena', 'Junkyard Titans poster titled Beat Preston, showing two robots facing off with Attack and Guard buttons', 640, 1391]
         ],
-        desc: 'Every line you crush in this block puzzle pays out in robot parts, and the robots you build fight in the Arena. Trade with friends, collect cards. Free, no ads. iPhone, iPad and Android.'
+        desc: 'Every line you crush in this block puzzle pays out in robot parts, and the robots you build fight down the Road. Trade with friends, collect cards. Free, no ads. iPhone, iPad and Android.'
     },
     {
         id: 'healthtrail-medical',
@@ -158,7 +158,7 @@ const watchers = [
         icon: 'copper-watcher',
         tint: 'copper',
         shot: ['copper-signals', 'Copper Watcher signals screen'],
-        desc: 'Spot price, CPER, COPX and COPP, the Dr Copper signal and a scrap calculator in 10 currencies.'
+        desc: 'Spot price, CPER, COPX and COPP, the Dr Copper signal and a scrap calculator in 12 currencies.'
     },
     {
         id: 'lithium-watcher',
@@ -357,7 +357,7 @@ const watchers = [
                         <div class="fine-body" id="fine-body">
                             <div>
                                 <p>
-                                    <b>The exceptions, stated plainly.</b> Optional AI scanning in HealthTrail Medical and SnapLedger sends the photo or file you chose to an AI provider to read it, and it is not used to train their models. Family Lists keeps your shared lists on our server, because that's how they reach your family, and only people in your family or household can see them. Junkyard Titans keeps a random game ID, your game-made name and your progress on our server so friends and trading work. Knock keeps an encrypted backup of your codes in your own iCloud Keychain, which we can't read and you can switch off. Knock and Oh Good, A Quiz each send us an anonymous count once a day, a random number and some totals, so we know how many people use them. The full detail is in the <a href="/privacy/">Privacy Policy</a>.
+                                    <b>The exceptions, stated plainly.</b> Optional AI scanning in HealthTrail Medical, SnapLedger and RidgePacker sends the photo or file you chose to an AI provider to read it, and it is not used to train their models. Family Lists keeps your shared lists on our server, because that's how they reach your family, and only people in your family or household can see them. Junkyard Titans keeps a random game ID, your game-made name and your progress on our server so friends and trading work. Knock keeps an encrypted backup of your codes in your own iCloud Keychain, which we can't read and you can switch off. Knock and Oh Good, A Quiz each send us an anonymous count once a day, a random number and some totals, so we know how many people use them. Escalator Field Command sends similar anonymous usage counts, and the questions you ask its Field Guide go to our server to be answered. A price alert in a Watcher app sends its target price and your phone's notification address to our server. Crash reports go to Sentry. The full detail is in the <a href="/privacy/">Privacy Policy</a>.
                                 </p>
                             </div>
                         </div>

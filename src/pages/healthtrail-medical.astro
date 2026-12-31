@@ -12,7 +12,7 @@ const faqs = [
     },
     {
         q: 'Is my health data really private?',
-        a: 'Yes. Your records are stored on your device, not in a cloud account we control, and they are never sold or shared for advertising. There is no analytics SDK, no third-party tracker, and no account that ties your medical history to a server. The one exception is optional AI scanning: when you choose to scan a photo of a document, card, or label, that image is sent to our AI provider to read it, and it is not stored by them for training. Everything else stays on your device, and you control your own backups and exports.'
+        a: 'Yes. Your records are stored on your device, not in a cloud account we control, and they are never sold or shared for advertising. There are no ads, no analytics and no account that ties your medical history to a server. Your records stay on your phone. The exceptions are optional AI scanning (when you choose to scan a photo of a document, card, or label, that image is sent to an AI provider to read it, and it is not used to train their models), anonymous crash reports, and a scrambled code that stops a free trial being restarted. You control your own backups and exports.'
     },
     {
         q: 'Can I track my whole family in one app?',
@@ -148,7 +148,7 @@ const pageStructuredData = {
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-emerald-700">Daily medication dashboard</h3>
-                <p class="text-body">A daily command center: today's doses, upcoming appointments, vaccinations due in the next 14 days, and one-tap call/book buttons for your top providers.</p>
+                <p class="text-body">A daily command center: today's doses, upcoming appointments, vaccinations coming due in the next 60 days, and one-tap call/book buttons for your top providers.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-emerald-700">Lab results with trend charts</h3>
@@ -283,7 +283,7 @@ const pageStructuredData = {
                     class="w-full rounded-2xl shadow-xl border border-line"
                 /></picture>
                 <figcaption class="mt-3 text-emerald-700 font-semibold text-sm">Your records stay on your phone</figcaption>
-                <p class="text-xs text-muted mt-1">Not saved on our servers, and we never sell your data. A photo you choose to scan is the one exception (see the <a href="/privacy/" class="underline">privacy page</a>).</p>
+                <p class="text-xs text-muted mt-1">Not saved on our servers, and we never sell your data. Photos you choose to scan and anonymous crash reports are the exceptions (see the <a href="/privacy/" class="underline">privacy page</a>).</p>
             </figure>
         </div>
     </section>
