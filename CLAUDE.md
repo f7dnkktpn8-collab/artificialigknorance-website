@@ -75,7 +75,7 @@ Live at https://artificialigknorance.com.
 | Family Lists | 6813696329 | us | teal | shipping (also Google Play) |
 | Junkyard Titans | 6826464717 | us | amber | shipping (also Google Play) |
 | Knock - Code Keeper | 6841531644 | us | amber | live 2026-12-02 (iPhone + Apple Watch, free) |
-| Oh Good, A Quiz | 6837857538 | us | hard-hat yellow/navy | live 2026-12-07 (iPhone + iPad, free for now) |
+| Oh Good, A Quiz | 6837857538 | us | hard-hat yellow/navy | live 2026-12-07 (iPhone + iPad; Android live 2026-12-14; free until the end of 8 Jan 2027, then 10 free questions and a paid Pro plan) |
 
 **Not on the site on purpose:** Clock-In Everyday (6791800212; Mike, 2026-12-07:
 "remove clock-in"; still on the App Store, so `privacy.astro` keeps covering its AI
@@ -178,7 +178,12 @@ Old anchors still exist: `#apps`, `#industry`, `#health`, `#financial`,
   Ghost; checked against the Counterweight `site/worker.js` 2026-12-14), so
   never write that the quiz has no sign-up or sends nothing you type. The quiz is
   also on Google Play (live 2026-12-14, `com.artificialigknorance.apprenticeprep`):
-  link it wherever the App Store link is.
+  link it wherever the App Store link is. Quiz pricing (checked 2026-12-30): every
+  question is free until the end of 8 January 2027, then the first 10 questions and
+  the flashcards stay free and Oh Good, A Quiz Pro (monthly or yearly) unlocks the
+  rest. The site says "first 10 questions free" so it stays true before and after
+  that date, and gives the date only in the quiz FAQ. Don't write "free right now"
+  or list prices (the app shows them in the buyer's own currency).
   **Never name CEIEP or NEIEP on this site's quiz pages, pictures or search data**
   (Mike, 2026-12-08: their lawyer asked; see the quiz and Counterweight notes).
   Say "the national Canadian elevator curriculum" and "the union's eight
@@ -197,10 +202,11 @@ Old anchors still exist: `#apps`, `#industry`, `#health`, `#financial`,
   OpenAI's own words: API data is not used for training, and may be kept up to
   30 days for abuse checks. Recheck https://developers.openai.com/api/docs/guides/your-data
   now and then.
-- **Android.** Three apps have a Google Play listing: Escalator Field Command
+- **Android.** Four apps have a Google Play listing: Escalator Field Command
   (`com.vibecode.escalatorfieldcommand`), Family Lists
-  (`com.artificialigknorance.familylists`) and Junkyard Titans
-  (`com.artificialigknorance.junkyardtitans`, live 2026-11, checked 2026-11-14).
+  (`com.artificialigknorance.familylists`), Junkyard Titans
+  (`com.artificialigknorance.junkyardtitans`, live 2026-11, checked 2026-11-14) and
+  Oh Good, A Quiz (`com.artificialigknorance.apprenticeprep`, live 2026-12-14).
   Everywhere their App Store badge appears (app page, homepage, and for
   Escalator the Elevator Code Answers and About pages) the Google Play badge
   (`public/images/google-play-badge.png`) sits beside it, and their JSON-LD
@@ -441,8 +447,8 @@ SnapLedger's App Store listing link switches when its 1.4.19 ships.)
 - App Store developer-page links contain Mike's name in the web address
   (`.../developer/mike-dangerfield/...`). Visible text is clean; the link
   addresses cannot be changed.
-- Only Escalator Field Command, Family Lists and Junkyard Titans have an Android
-  version on the site. If any other app reaches Google Play, add its badge (see
+- Only Escalator Field Command, Family Lists, Junkyard Titans and Oh Good, A Quiz
+  have an Android version on the site. If any other app reaches Google Play, add its badge (see
   Conventions).
 - Some store pictures carry the apps' own em dashes inside the app's text (for
   example Escalator's search bar reads "Search - or ask in plain words" with a
