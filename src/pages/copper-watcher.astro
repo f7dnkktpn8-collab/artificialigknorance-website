@@ -1,6 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { PRICING, trialSentence } from '../data/pricing';
+import { PRICING, trialSentence, lifetimeSentence } from '../data/pricing';
 
 const SITE_URL = 'https://artificialigknorance.com';
 const APP_STORE_URL = 'https://apps.apple.com/us/app/copper-watcher-cu/id6757655923';
@@ -10,7 +10,7 @@ const p = PRICING['copper-watcher'];
 const faqs = [
     {
         q: 'What is Copper Watcher?',
-        a: 'Copper Watcher is the iPhone app for copper investors, scrap dealers, electricians, and metal traders. It tracks the live copper spot price, top copper ETFs (CPER, COPX, COPP) and futures, prediction markets, a smarter sentiment badge, the Dr Copper signal vs the S&P 500, a scrap calculator, and a portfolio with realized profit tracking.'
+        a: 'Copper Watcher is the iPhone and iPad app for copper investors, scrap dealers, electricians, and metal traders. It tracks the live copper spot price, top copper ETFs (CPER, COPX, COPP) and futures, prediction markets, a smarter sentiment badge, the Dr Copper signal vs the S&P 500, a scrap calculator, and a portfolio with realized profit tracking.'
     },
     {
         q: 'How is the copper spot price tracked?',
@@ -26,7 +26,7 @@ const faqs = [
     },
     {
         q: 'What are Prediction Markets?',
-        a: 'A live read of Polymarket bets on the forces driving copper (China manufacturing, data-center buildout, industrial production, recession risk), pulled into a section of the Charts tab.'
+        a: 'A live read of Polymarket bets on the forces driving copper (China manufacturing, data-center buildout, industrial production, recession risk), shown on the Signals tab.'
     },
     {
         q: 'What does the Smarter Sentiment badge do?',
@@ -42,11 +42,11 @@ const faqs = [
     },
     {
         q: 'What currencies are supported?',
-        a: 'Ten: CAD, USD, EUR, GBP, INR, AUD, CHF, JPY, CNY, and HKD. Pick one and the entire app switches.'
+        a: 'Twelve: CAD, USD, EUR, GBP, INR, AUD, JPY, CHF, CNY, HKD, SGD, and BRL. Pick one and the entire app switches.'
     },
     {
         q: 'What does Premium cost?',
-        a: `Free to download. The Portfolio and What-If tabs are unlocked with a Copper Watcher subscription at ${p.monthly} per month or ${p.yearly} per year. ${trialSentence('copper-watcher')} Subscribers can see their plan, price and renewal date in Settings, and switch plans without leaving the app.`
+        a: `Free to download. The Portfolio, What-If and Signals tabs are unlocked with a Copper Watcher subscription at ${p.monthly} per month or ${p.yearly} per year. ${lifetimeSentence('copper-watcher')} ${trialSentence('copper-watcher')} Subscribers can see their plan, price and renewal date in Settings, and switch plans without leaving the app.`
     }
 ];
 
@@ -74,7 +74,7 @@ const pageStructuredData = {
 
 <Layout
     title="Copper Watcher | Live Copper Spot, Dr Copper Signal, Prediction Markets"
-    description="Live copper spot price, ETFs (CPER, COPX, COPP), futures, the Dr Copper signal vs S&P 500, Polymarket prediction markets, sentiment badge, scrap calculator, and portfolio with realized P&L. Free iPhone app for copper investors, scrap dealers, electricians, and traders."
+    description="Live copper spot price, ETFs (CPER, COPX, COPP), futures, the Dr Copper signal vs S&P 500, Polymarket prediction markets, sentiment badge, scrap calculator, and portfolio with realized P&L. Free iPhone and iPad app for copper investors, scrap dealers, electricians, and traders."
     ogImage={APP_ICON}
     twitterCard="summary_large_image"
     smartAppId="6757655923"
@@ -142,7 +142,7 @@ const pageStructuredData = {
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-amber-700">Live spot + Today&apos;s Pulse</h3>
-                <p class="text-body">Spot copper updated through the trading day with a live heartbeat indicator. Today&apos;s Pulse gives a one-sentence read on what&apos;s moving, and a second line says whether copper is following the S&amp;P, tracking China, or moving on its own. Charts from 1D through 10Y and MAX, line or dot styles, rotate for fullscreen.</p>
+                <p class="text-body">Spot copper updated through the trading day with a live heartbeat indicator. Today&apos;s Pulse gives a one-sentence read on what&apos;s moving, and a second line says whether copper is following the S&amp;P, tracking China, or moving on its own. Charts from 1D through 5Y and ALL, line or dot styles, rotate for fullscreen.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-amber-700">Copper ETFs &amp; futures</h3>
@@ -321,7 +321,7 @@ const pageStructuredData = {
     <!-- Final CTA -->
     <section class="text-center mb-16 bg-gradient-to-br from-amber-500/15 to-orange-500/15 rounded-3xl p-8 md:p-12 border border-amber-400/20">
         <h2 class="text-3xl sm:text-4xl font-bold mb-4">Get Copper Watcher</h2>
-        <p class="text-body text-lg mb-8 max-w-2xl mx-auto">Free download on the App Store. Built for iPhone, designed for the copper market.</p>
+        <p class="text-body text-lg mb-8 max-w-2xl mx-auto">Free download on the App Store. Built for iPhone and iPad, designed for the copper market.</p>
         <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" class="inline-block transition-transform duration-200 hover:scale-105" aria-label="Download on the App Store"><img src="/images/appstore-badge.svg" alt="Download on the App Store" class="h-14 w-auto" loading="lazy" /></a>
         <p class="mt-6 text-sm text-muted">Or browse <a href="/" class="text-amber-700 hover:text-amber-900 underline">all Artificial Igknorance apps</a>.</p>
     </section>

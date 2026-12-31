@@ -8,9 +8,12 @@
 // Checked 2026-10-12 against the public US App Store pages and the metals apps'
 // own notes: Gold, Silver, Copper and Lithium Watcher are all $1.99 a month or
 // $9.99 a year in US dollars. A Lifetime plan ($24.99) is listed here only when
-// people can really buy it inside the live app. Today that is Gold Watcher.
+// people can really buy it inside the live app. Today that is Gold Watcher and Copper Watcher.
 // Free trials checked in App Store Connect 2026-10-12: Gold and Silver 3 days,
 // Copper and Lithium 7 days, each on both the monthly and the yearly plan.
+// 2026-12-30: Copper's Lifetime ($24.99) now shows in its live App Store listing and the live
+// 2.9.9 paywall, so it is listed here. Silver and Lithium show no Lifetime purchase yet.
+// RidgePacker was removed: every feature is free there and the plans were taken off sale.
 
 export type TrialScope = 'monthly' | 'yearly' | 'both' | null;
 
@@ -35,9 +38,8 @@ export interface AppPricing {
 export const PRICING: Record<string, AppPricing> = {
     'gold-watcher':    { monthly: '$1.99', yearly: '$9.99', lifetime: '$24.99', trialDays: 3, trialScope: 'both' },
     'silver-watcher':  { monthly: '$1.99', yearly: '$9.99', trialDays: 3, trialScope: 'both' },
-    'copper-watcher':  { monthly: '$1.99', yearly: '$9.99', trialDays: 7, trialScope: 'both' },
+    'copper-watcher':  { monthly: '$1.99', yearly: '$9.99', lifetime: '$24.99', trialDays: 7, trialScope: 'both' },
     'lithium-watcher': { monthly: '$1.99', yearly: '$9.99', trialDays: 7, trialScope: 'both' },
-    'ridgepacker':     { monthly: null,    yearly: null,     trialDays: 3, trialScope: 'both' },
     'escalator-field-command': {
         monthly: null,
         yearly: null,
@@ -53,7 +55,7 @@ export function trialSentence(slug: string): string {
     if (!p || !p.trialDays) return '';
     if (p.trialText) return p.trialText;
     if (!p.trialScope) return '';
-    if (p.trialScope === 'both')    return `Both plans come with a ${p.trialDays}-day free trial.`;
+    if (p.trialScope === 'both')    return `The monthly and yearly plans both come with a ${p.trialDays}-day free trial.`;
     if (p.trialScope === 'yearly')  return `The yearly plan comes with a ${p.trialDays}-day free trial.`;
     if (p.trialScope === 'monthly') return `The monthly plan comes with a ${p.trialDays}-day free trial.`;
     return '';

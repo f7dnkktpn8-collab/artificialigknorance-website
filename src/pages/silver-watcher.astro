@@ -10,7 +10,7 @@ const p = PRICING['silver-watcher'];
 const faqs = [
     {
         q: 'What is Silver Watcher?',
-        a: 'Silver Watcher is the iPhone app for silver stackers, coin collectors, and precious-metals investors. It tracks the live silver spot price, top silver ETFs (SLV, SIVR, PSLV) and futures, the gold/silver ratio with buy/sell signals, prediction markets, a smarter sentiment badge, seasonal patterns, a purity calculator, and a purity-aware portfolio with realized profit tracking.'
+        a: 'Silver Watcher is the iPhone and iPad app for silver stackers, coin collectors, and precious-metals investors. It tracks the live silver spot price, top silver ETFs (SLV, SIVR, PSLV) and futures, the gold/silver ratio with buy/sell signals, prediction markets, a smarter sentiment badge, seasonal patterns, a purity calculator, and a purity-aware portfolio with realized profit tracking.'
     },
     {
         q: 'How is the silver spot price tracked?',
@@ -26,7 +26,7 @@ const faqs = [
     },
     {
         q: 'What are Prediction Markets?',
-        a: 'A live read of Polymarket bets on the macro forces that move silver (Fed rate cuts, inflation, recession risk, plus solar and EV demand), pulled into a section of the Charts tab.'
+        a: 'A live read of Polymarket bets on the macro forces that move silver (Fed rate cuts, inflation, recession risk, plus solar and EV demand), shown on the Signals tab.'
     },
     {
         q: 'What does the Smarter Sentiment badge do?',
@@ -34,7 +34,7 @@ const faqs = [
     },
     {
         q: 'How does the gold/silver ratio work?',
-        a: 'The app tracks the gold-to-silver ratio in real time with a full 5-year historical chart. You see the current ratio against its low, average, and high, and built-in buy/sell signals tell you when silver is historically cheap or expensive relative to gold.'
+        a: 'The app tracks the gold-to-silver ratio in real time with timeframes from 1Y to MAX. You see the current ratio against its low, average, and high, and built-in buy/sell signals tell you when silver is historically cheap or expensive relative to gold.'
     },
     {
         q: 'How does the purity calculator work?',
@@ -46,7 +46,7 @@ const faqs = [
     },
     {
         q: 'What does Premium cost?',
-        a: `Free to download. The Portfolio and What-If tabs are unlocked with a Silver Watcher subscription at ${p.monthly} per month or ${p.yearly} per year. ${trialSentence('silver-watcher')} Subscribers can see their plan, price and renewal date in Settings, and switch plans without leaving the app.`
+        a: `Free to download. The Portfolio, What-If and Signals tabs are unlocked with a Silver Watcher subscription at ${p.monthly} per month or ${p.yearly} per year. ${trialSentence('silver-watcher')} Subscribers can see their plan, price and renewal date in Settings, and switch plans without leaving the app.`
     }
 ];
 
@@ -142,7 +142,7 @@ const pageStructuredData = {
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-slate-700">Live spot + Today&apos;s Pulse</h3>
-                <p class="text-body">Spot silver updated through the trading day with a live heartbeat indicator. Today&apos;s Pulse gives a one-sentence read on what&apos;s moving, and a second line says whether silver is following gold or the industrial side, using live gold and copper moves. Charts from 1D through 10Y and MAX, line or dot styles, rotate for fullscreen.</p>
+                <p class="text-body">Spot silver updated through the trading day with a live heartbeat indicator. Today&apos;s Pulse gives a one-sentence read on what&apos;s moving, and a second line says whether silver is following gold or the industrial side, using live gold and copper moves. Charts from 1D through 5Y and ALL, line or dot styles, rotate for fullscreen.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-slate-700">Gold/silver ratio + buy/sell signal</h3>
@@ -317,7 +317,7 @@ const pageStructuredData = {
     <!-- Final CTA -->
     <section class="text-center mb-16 bg-gradient-to-br from-slate-500/15 to-gray-500/15 rounded-3xl p-8 md:p-12 border border-slate-400/20">
         <h2 class="text-3xl sm:text-4xl font-bold mb-4">Get Silver Watcher</h2>
-        <p class="text-body text-lg mb-8 max-w-2xl mx-auto">Free download on the App Store. Built for iPhone, designed for the silver market.</p>
+        <p class="text-body text-lg mb-8 max-w-2xl mx-auto">Free download on the App Store. Built for iPhone and iPad, designed for the silver market.</p>
         <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" class="inline-block transition-transform duration-200 hover:scale-105" aria-label="Download on the App Store"><img src="/images/appstore-badge.svg" alt="Download on the App Store" class="h-14 w-auto" loading="lazy" /></a>
         <p class="mt-6 text-sm text-muted">Or browse <a href="/" class="text-slate-700 hover:text-slate-900 underline">all Artificial Igknorance apps</a>.</p>
     </section>

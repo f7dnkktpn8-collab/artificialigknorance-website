@@ -10,15 +10,15 @@ const p = PRICING['lithium-watcher'];
 const faqs = [
     {
         q: 'What is Lithium Watcher?',
-        a: 'Lithium Watcher is the iPhone app for lithium investors and EV-market enthusiasts. It tracks the lithium price via three sources (Lithium Hydroxide CME futures, the GSCI Lithium Index, and the LIT ETF), lithium mining stocks (ALB, SQM, PLL, LAC), the major EV manufacturers (Tesla, Rivian, Lucid, NIO, XPeng, Li Auto, BYD), prediction markets, a smarter sentiment badge, seasonal patterns, and a portfolio with realized profit tracking.'
+        a: 'Lithium Watcher is the iPhone and iPad app for lithium investors and EV-market enthusiasts. It tracks the lithium price via three sources (Lithium Hydroxide CME futures, the GSCI Lithium Index, and the LIT ETF), lithium mining stocks (ALB, SQM, SGML, LAC, GNENF), the major EV manufacturers (Tesla, Rivian, Lucid, NIO, XPeng, Li Auto, BYD), prediction markets, a smarter sentiment badge, seasonal patterns, and a portfolio with realized profit tracking.'
     },
     {
         q: 'How is the lithium price tracked?',
-        a: 'Lithium Watcher pulls three live sources updated throughout the trading day: Lithium Hydroxide CME futures, the GSCI Lithium Index, and the LIT ETF (Global X Lithium & Battery Tech). Today\'s Pulse gives a one-sentence read on what\'s moving, and a second line says whether EV stocks or the lithium miners are driving the day. Historical charts cover 1D, 1W, 1M, 3M, 6M, 1Y, and 5Y, switchable between line and dot styles. Rotate your iPhone for immersive fullscreen charts.'
+        a: 'Lithium Watcher pulls three live sources updated throughout the trading day: Lithium Hydroxide CME futures, the GSCI Lithium Index, and the LIT ETF (Global X Lithium & Battery Tech). Today\'s Pulse gives a one-sentence read on what\'s moving, and a second line says whether EV stocks or the lithium miners are driving the day. Historical charts cover 1D, 1W, 1M, 3M, 1Y, 5Y, and ALL, switchable between line and dot styles. Rotate your iPhone for immersive fullscreen charts.'
     },
     {
         q: 'What lithium ETFs and stocks does it cover?',
-        a: 'Lithium ETFs include LIT (Global X Lithium & Battery Tech) and KARS (KraneShares Electric Vehicles & Future Mobility). Mining stocks include Albemarle (ALB), Sociedad Química y Minera (SQM), Piedmont Lithium (PLL), and Lithium Americas (LAC).'
+        a: 'Lithium ETFs include LIT (Global X Lithium & Battery Tech) and KARS (KraneShares Electric Vehicles & Future Mobility). Mining stocks include Albemarle (ALB), Sociedad Química y Minera (SQM), Sigma Lithium (SGML), Lithium Americas (LAC), and Ganfeng (GNENF).'
     },
     {
         q: 'What is the EV Market tab?',
@@ -34,7 +34,7 @@ const faqs = [
     },
     {
         q: 'What are Prediction Markets?',
-        a: 'A live read of Polymarket bets on the forces driving lithium demand (Tesla quarterly numbers, Rivian deliveries, EV sales targets, battery supply chains), pulled into a section of the Charts tab.'
+        a: 'A live read of Polymarket bets on the forces driving lithium demand (Tesla quarterly numbers, Rivian deliveries, EV sales targets, battery supply chains), shown on the Signals tab.'
     },
     {
         q: 'What does the Smarter Sentiment badge do?',
@@ -50,7 +50,7 @@ const faqs = [
     },
     {
         q: 'What does Premium cost?',
-        a: `Free to download. The Portfolio tab and the Picks & Shovels section are unlocked with a Lithium Watcher subscription at ${p.monthly} per month or ${p.yearly} per year. ${trialSentence('lithium-watcher')} Subscribers can see their plan, price and renewal date in Settings, and switch plans without leaving the app.`
+        a: `Free to download. The Portfolio and Signals tabs and the Picks & Shovels section are unlocked with a Lithium Watcher subscription at ${p.monthly} per month or ${p.yearly} per year. ${trialSentence('lithium-watcher')} Subscribers can see their plan, price and renewal date in Settings, and switch plans without leaving the app.`
     }
 ];
 
@@ -78,7 +78,7 @@ const pageStructuredData = {
 
 <Layout
     title="Lithium Watcher | Live Lithium Price, EV Market, Prediction Markets"
-    description="Track lithium via three sources (Lithium Hydroxide CME futures, GSCI Lithium Index, LIT ETF), mining stocks (ALB, SQM, PLL, LAC), and EV manufacturers (Tesla, Rivian, NIO, XPeng, BYD) on a single compare chart, plus a Lithium vs EV Makers view. Prediction markets, sentiment, seasonal patterns, and portfolio with realized P&L."
+    description="Track lithium via three sources (Lithium Hydroxide CME futures, GSCI Lithium Index, LIT ETF), mining stocks (ALB, SQM, SGML, LAC, GNENF), and EV manufacturers (Tesla, Rivian, NIO, XPeng, BYD) on a single compare chart, plus a Lithium vs EV Makers view. Prediction markets, sentiment, seasonal patterns, and portfolio with realized P&L."
     ogImage={APP_ICON}
     twitterCard="summary_large_image"
     smartAppId="6761344726"
@@ -126,7 +126,7 @@ const pageStructuredData = {
     <section class="flex flex-wrap gap-2 justify-center md:justify-start mb-12">
         <span class="px-3 py-1 bg-teal-500/20 text-teal-700 rounded-full text-sm">Home &amp; Lock Screen widgets</span>
         <span class="px-3 py-1 bg-teal-500/20 text-teal-700 rounded-full text-sm">CME · GSCI · LIT</span>
-        <span class="px-3 py-1 bg-teal-500/20 text-teal-700 rounded-full text-sm">ALB · SQM · PLL · LAC</span>
+        <span class="px-3 py-1 bg-teal-500/20 text-teal-700 rounded-full text-sm">ALB · SQM · SGML · LAC</span>
         <span class="px-3 py-1 bg-teal-500/20 text-teal-700 rounded-full text-sm">EV Market compare chart</span>
         <span class="px-3 py-1 bg-teal-500/20 text-teal-700 rounded-full text-sm">Lithium vs EV makers</span>
         <span class="px-3 py-1 bg-teal-500/20 text-teal-700 rounded-full text-sm">Picks &amp; Shovels (Premium)</span>
@@ -151,7 +151,7 @@ const pageStructuredData = {
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-teal-700">Three live lithium prices</h3>
-                <p class="text-body">Lithium Hydroxide CME futures, the GSCI Lithium Index, and the LIT ETF, all updated throughout the trading day. Today&apos;s Pulse gives a one-sentence read on what&apos;s moving, and a second line says whether EV stocks or the lithium miners are driving the day. Charts from 1D through 10Y and MAX, line or dot styles, rotate for fullscreen.</p>
+                <p class="text-body">Lithium Hydroxide CME futures, the GSCI Lithium Index, and the LIT ETF, all updated throughout the trading day. Today&apos;s Pulse gives a one-sentence read on what&apos;s moving, and a second line says whether EV stocks or the lithium miners are driving the day. Charts from 1D through 5Y and ALL, line or dot styles, rotate for fullscreen.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-teal-700">Buy/sell signal on LIT</h3>
@@ -159,7 +159,7 @@ const pageStructuredData = {
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-teal-700">Mining stocks &amp; battery ETFs</h3>
-                <p class="text-body">Lithium mining stocks (ALB, SQM, PLL, LAC, SGML) alongside lithium ETFs (LIT, BATT, REMX, DRIV) and the KraneShares EV ETF (KARS), the full battery-and-EV supply chain in one place.</p>
+                <p class="text-body">Lithium mining stocks (ALB, SQM, SGML, LAC, GNENF) alongside lithium ETFs (LIT, BATT, REMX, DRIV) and the KraneShares EV ETF (KARS), the full battery-and-EV supply chain in one place.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-teal-700">EV Market compare chart</h3>
@@ -167,11 +167,11 @@ const pageStructuredData = {
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-teal-700">Picks &amp; Shovels</h3>
-                <p class="text-body">A Premium section of companies that profit from lithium demand, heavy equipment makers like Caterpillar, mining service providers, and infrastructure plays. A different angle on lithium exposure beyond the miners themselves.</p>
+                <p class="text-body">A Premium section of companies that profit from lithium demand, heavy equipment makers like Caterpillar and diversified miners like Rio Tinto. A different angle on lithium exposure beyond the miners themselves.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-teal-700">Portfolio with realized P&amp;L</h3>
-                <p class="text-body">Track LIT, ALB, SQM, PLL, LAC and other lithium-sector positions. Live P&amp;L per position, gifts flagged separately, and realized profit logged across every closed position when you record a sale. Export the whole portfolio to a spreadsheet any time, and import one back in.</p>
+                <p class="text-body">Track LIT, ALB, SQM, SGML, LAC and other lithium-sector positions. Live P&amp;L per position, gifts flagged separately, and realized profit logged across every closed position when you record a sale. Export the whole portfolio to a spreadsheet any time, and import one back in.</p>
             </div>
             <div class="bg-white rounded-2xl p-6 hover:shadow-md transition-all border border-line">
                 <h3 class="text-xl font-bold mb-2 text-teal-700">Signals</h3>
@@ -326,7 +326,7 @@ const pageStructuredData = {
     <!-- Final CTA -->
     <section class="text-center mb-16 bg-gradient-to-br from-teal-500/15 to-cyan-500/15 rounded-3xl p-8 md:p-12 border border-teal-400/20">
         <h2 class="text-3xl sm:text-4xl font-bold mb-4">Get Lithium Watcher</h2>
-        <p class="text-body text-lg mb-8 max-w-2xl mx-auto">Free download on the App Store. Built for iPhone, designed for the lithium and EV markets.</p>
+        <p class="text-body text-lg mb-8 max-w-2xl mx-auto">Free download on the App Store. Built for iPhone and iPad, designed for the lithium and EV markets.</p>
         <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer" class="inline-block transition-transform duration-200 hover:scale-105" aria-label="Download on the App Store"><img src="/images/appstore-badge.svg" alt="Download on the App Store" class="h-14 w-auto" loading="lazy" /></a>
         <p class="mt-6 text-sm text-muted">Or browse <a href="/" class="text-teal-700 hover:text-teal-900 underline">all Artificial Igknorance apps</a>.</p>
     </section>
